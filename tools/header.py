@@ -52,7 +52,7 @@ def mobile_menu():
     for col in ['Photography', 'Production', 'Growth', 'Brand & Web']:
         grp += f'<b>{esc(col)}</b>' + ''.join(f'<a href="{u}">{esc(n)}</a>' for c, n, d, u, ic in MENU if c == col)
     return ('<nav class="mnav" aria-label="Mobile menu"><details open><summary>Services <span>+</span></summary><div class="grp">' + grp + '</div></details>'
-            '<a href="/">Home</a><a href="/about/">About</a><a href="/work/">Work</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a>'
+            '<a href="/">Home</a><a href="/about/">About</a><a href="/work/">Work</a><a href="/blog/">Blog</a><a href="/free-tools/">Free Tools</a><a href="/contact/">Contact</a>'
             '<div class="mfoot"><a href="https://wa.me/923009590042">WhatsApp +92 300 959 0042</a><a href="mailto:hello@digitallineup.com">hello@digitallineup.com</a><span>Studio in Multan, Pakistan. Working worldwide.</span></div></nav>')
 
 
@@ -68,6 +68,6 @@ def header_html(active='', cur_service='', cta_href='/contact/'):
     return (f'<header class="hd"><div class="wrap"><a class="logo" href="/" aria-label="Digital Lineup home"><img src="/logo-dark.svg" alt="Digital Lineup" width="98" height="36"></a>'
             f'<nav class="main" aria-label="Main">{a("home", "/", "Home")}{a("about", "/about/", "About")}{a("work", "/work/", "Work")}'
             f'<div class="has{svc_on}"><button type="button" aria-expanded="false">Services {DOWN}</button>{mega(cur_service)}</div>'
-            f'{a("blog", "/blog/", "Blog")}{a("contact", "/contact/", "Contact")}</nav>'
+            f'{a("blog", "/blog/", "Blog")}{a("tools", "/free-tools/", "Free Tools")}{a("contact", "/contact/", "Contact")}</nav>'
             f'<a class="cta" href="{cta_href}">Start a project</a><button class="burger" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button></div></header>'
             + mobile_menu())

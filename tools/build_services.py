@@ -76,7 +76,7 @@ def footer():
     return f'''<footer class="ft"><div class="wrap">
 <div class="cols"><div><h6>Studio</h6><address>Office #1, Basement, Al Shifa Hospital, Masoom Shah Rd, Ahmad Park Colony, Multan, Pakistan.<br><br>Working with brands worldwide.</address></div>
 <div><h6>Services</h6>{svc}</div>
-<div><h6>Company</h6><a href="/work/">Work</a><a href="/about/">About</a><a href="/blog/">Blog</a><a href="/playbooks/">Playbooks</a><a href="/contact/">Contact</a><a href="/ali-hannan-siddique/">Founder</a></div>
+<div><h6>Company</h6><a href="/work/">Work</a><a href="/about/">About</a><a href="/blog/">Blog</a><a href="/playbooks/">Playbooks</a><a href="/free-tools/">Free Tools</a><a href="/contact/">Contact</a><a href="/ali-hannan-siddique/">Founder</a></div>
 <div><h6>Follow</h6><a href="https://www.instagram.com/digitallineup_/">Instagram</a><a href="https://www.linkedin.com/company/digital-lineup-agency">LinkedIn</a><a href="https://www.facebook.com/digitallineup1">Facebook</a><a href="https://www.youtube.com/@DigitalLineup">YouTube</a><a href="https://wa.me/923009590042">WhatsApp</a></div></div>
 <div class="big" aria-hidden="true">{word}</div>
 <div class="base"><span>&copy; <span data-year>2026</span> Digital Lineup. All rights reserved.</span><span><a href="/privacy-policy/">Privacy</a></span></div>
@@ -92,6 +92,17 @@ def playbooks():
         if meta.get('playbook') and not meta.get('noindex'):
             out.append(meta)
     return sorted(out, key=lambda x: x['playbook']['n'])
+
+
+def tools_list():
+    """Every source page that declares a "tool" block, ordered by its number."""
+    out = []
+    for f in sorted(SRC.glob('*.html')):
+        m = re.match(r'\s*<!--(.*?)-->', f.read_text(encoding='utf-8'), re.S)
+        meta = json.loads(m.group(1))
+        if meta.get('page') == 'tool' and not meta.get('noindex'):
+            out.append(meta)
+    return sorted(out, key=lambda x: x['tool'].get('n', '99'))
 
 
 def build_one(src):
@@ -135,6 +146,32 @@ def build_one(src):
              'publisher': {'@type': 'ProfessionalService', '@id': SITE + '/#org', 'name': 'Digital Lineup', 'url': SITE + '/'}},
             {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': crumbs},
         ]
+    elif meta.get('page') == 'tool':
+        tl = meta.get('tool', {})
+        ld = [
+            {'@context': 'https://schema.org', '@type': 'WebApplication', 'name': meta['title'], 'url': url, 'description': desc,
+             'applicationCategory': 'BusinessApplication', 'operatingSystem': 'Any (runs in the browser)', 'browserRequirements': 'Requires JavaScript',
+             'isAccessibleForFree': True, 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},
+             'featureList': tl.get('features', []),
+             'publisher': {'@type': 'ProfessionalService', '@id': SITE + '/#org', 'name': 'Digital Lineup', 'url': SITE + '/'}},
+            {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+                {'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': SITE + '/'},
+                {'@type': 'ListItem', 'position': 2, 'name': 'Free Tools', 'item': SITE + '/free-tools/'},
+                {'@type': 'ListItem', 'position': 3, 'name': meta['title'], 'item': url}]},
+        ]
+    elif meta.get('page') == 'tools':
+        tls = tools_list()
+        ld = [
+            {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': meta['title'], 'url': url, 'description': desc,
+             'isPartOf': {'@id': SITE + '/#website'},
+             'mainEntity': {'@type': 'ItemList', 'itemListElement': [
+                 {'@type': 'ListItem', 'position': i + 1, 'url': SITE + tm['path'], 'name': tm['title']} for i, tm in enumerate(tls)]}},
+            {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+                {'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': SITE + '/'},
+                {'@type': 'ListItem', 'position': 2, 'name': 'Free Tools', 'item': url}]},
+        ]
+        cards = ''.join(f'''<a class="tl-card" href="{tm['path']}" data-rv><span class="tl-k">{esc(tm['tool']['kicker'])}</span><h2>{esc(tm['title'])}</h2><p>{esc(tm['tool']['summary'])}</p><span class="tl-go">Open the tool <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>''' for tm in tls)
+        body = body.replace('<!--TOOLS-->', cards)
     elif meta.get('page') == 'playbooks':
         pbs = playbooks()
         ld = [

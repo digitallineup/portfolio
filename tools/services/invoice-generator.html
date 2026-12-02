@@ -1,0 +1,402 @@
+<!--{
+"title": "Free Invoice Generator",
+"seo_title": "Free Invoice Generator & Invoice Maker: PDF, No Sign Up",
+"description": "Make a professional invoice in 60 seconds. Free invoice generator with 4 templates, your logo and colours, PKR and 20 currencies, tax and signature. Download PDF or Word. No sign up.",
+"path": "/free-tools/invoice-generator/",
+"page": "tool",
+"tool": {"name": "Free Invoice Generator", "kicker": "Invoices", "summary": "Make a professional invoice with your logo, colours and tax in 60 seconds. Download PDF or Word. No sign up, nothing stored.", "n": "01", "features": ["PDF and Word (.docx) download", "4 invoice templates", "Custom brand colour and 5 fonts", "Logo upload", "20 currencies including PKR", "Sales tax, GST or VAT", "Discounts, shipping and part payments", "Drawn or uploaded signature", "Quotation, estimate, proforma, tax invoice and receipt", "Automatic invoice numbering", "No sign up, data stays in the browser"]},
+"nav": "tools",
+"service": "Branding & Identity",
+"og_image": "/free-tools/assets/invoice-og.png",
+"faqs": [
+ ["Is this invoice generator really free?", "Yes. No sign up, no card, no watermark over your invoice and no limit on how many you make. A small line at the very bottom says the invoice was made with our free tool."],
+ ["Do you store my invoice or my client's details?", "No. The invoice is built inside your own browser and the file is created on your device. Nothing you type is sent to Digital Lineup or anyone else. A draft is kept in this browser only, so you can come back to it, and the Clear all button wipes it."],
+ ["Can I add my logo, brand colour and font?", "Yes. Upload a PNG or JPG logo, pick one of four templates, choose any brand colour and one of five fonts. The preview updates as you type and the download matches it exactly."],
+ ["Can I make an invoice in Pakistani rupees?", "Yes. PKR is the default and there are 20 currencies, including USD, AED, SAR, GBP, EUR and AUD. Amounts are formatted for you."],
+ ["How do I add sales tax or GST?", "Enter the tax name (Sales tax, GST or VAT) and the rate. The tool works out the tax on the amount after any discount and adds it to the total. Add your NTN or STRN in the tax ID fields if you are registered."],
+ ["Can I download the invoice as a Word file?", "Yes. Download PDF for sending to clients, or Word (.docx) if you want to edit the invoice further in Microsoft Word or Google Docs."],
+ ["Can I make a quotation, estimate or receipt with it?", "Yes. Change the document type to Quotation, Estimate, Proforma Invoice, Tax Invoice or Receipt. The labels on the document change to match, for example Valid until on a quotation."],
+ ["Will the next invoice number go up by itself?", "Yes. After each download the invoice number moves to the next one, so INV-0007 becomes INV-0008, and your business details stay filled in for next time on this device."]
+]
+}-->
+<style>
+.inv-hero{padding-bottom:0!important}
+.inv-hero .top{gap:18px!important}
+.inv-hero h1{font-size:clamp(36px,4.4vw,60px)!important}
+.inv-hero{padding-top:clamp(24px,3.5vw,48px)!important}
+.inv-hero .lead{max-width:60ch}
+.inv-chips{display:flex;flex-wrap:wrap;gap:8px}
+.inv-chips span{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;background:#fff;border:1px solid var(--line);font-size:14px}
+.inv-chips span:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--lime)}
+#inv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(18px,2.4vw,32px);align-items:start;margin-top:clamp(28px,4vw,44px)}
+.inv-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(18px,2.2vw,26px);margin-bottom:14px}
+.inv-card h2{font-size:18px;font-weight:600;letter-spacing:-.01em;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.inv-card h2 i{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:9px;background:var(--ink);color:var(--lime);font-style:normal;font-size:13px}
+.inv-g{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.inv-g .full{grid-column:1/-1}
+#inv-form label{display:flex;flex-direction:column;gap:5px;font-size:13px;color:var(--muted)}
+#inv-form label[hidden]{display:none}
+#inv-form input,#inv-form select,#inv-form textarea{font:inherit;font-size:15px;color:var(--ink);background:#fbfaf8;border:1px solid var(--line);border-radius:11px;padding:11px 12px;width:100%;min-width:0;transition:border-color .2s,background .2s}
+#inv-form textarea{resize:vertical;min-height:74px;line-height:1.45}
+#inv-form input:focus,#inv-form select:focus,#inv-form textarea:focus{outline:0;border-color:var(--ink);background:#fff}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#inv-form label.inv-up{flex-direction:row}
+.inv-up{display:flex;align-items:center;gap:14px;border:1.5px dashed rgba(3,24,14,.25);border-radius:14px;padding:12px;cursor:pointer;margin-bottom:12px}
+.inv-up:hover{border-color:var(--ink)}
+.inv-up input{display:none}
+.inv-up .pv{width:64px;height:44px;border-radius:8px;background:#f4f2ee;display:grid;place-items:center;overflow:hidden;flex:0 0 64px}
+.inv-up .pv img{max-width:100%;max-height:100%}
+.inv-up .pv:empty:before{content:"+";font-size:22px;color:var(--muted)}
+.inv-up b{display:block;color:var(--ink);font-size:15px;font-weight:600}
+.inv-up small{font-size:13px;color:var(--muted)}
+.inv-up .rm{margin-left:auto;background:none;border:0;color:var(--muted);text-decoration:underline;font-size:13px;cursor:pointer;display:none}
+.inv-up.has .rm{display:block}
+#inv-items .it{display:grid;grid-template-columns:minmax(0,1fr) 62px 104px 96px 30px;gap:8px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
+#inv-items .it:first-child{border-top:0;padding-top:0}
+#inv-items .it-d{display:grid;gap:6px}
+#inv-items input.det{font-size:13px!important;padding:8px 12px!important}
+#inv-items .q span,#inv-items .p span{font-size:12px}
+#inv-items output{align-self:center;text-align:right;font-weight:600;font-size:14px;padding-top:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#inv-items .x{align-self:center;margin-top:16px;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:18px;line-height:1;cursor:pointer;color:var(--muted)}
+#inv-items .x:hover:not(:disabled){border-color:#d93025;color:#d93025}
+#inv-items .x:disabled{opacity:.35;cursor:default}
+.inv-add{margin-top:12px;display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border-radius:99px;border:1px solid var(--ink);background:#fff;font:inherit;font-size:15px;cursor:pointer}
+.inv-add:hover{background:var(--ink);color:#fff}
+.inv-pad{border:1.5px dashed rgba(3,24,14,.25);border-radius:14px;background:#fbfaf8}
+#inv-pad{display:block;width:100%;height:120px;touch-action:none;cursor:crosshair}
+.inv-pad-acts{display:flex;gap:8px;padding:8px;border-top:1px solid var(--line);justify-content:flex-end}
+.inv-pad-acts button,.inv-mini{font:inherit;font-size:13px;padding:7px 12px;border-radius:99px;border:1px solid var(--line);background:#fff;cursor:pointer}
+.inv-pad-acts button:last-child{background:var(--ink);color:#fff;border-color:var(--ink)}
+.inv-row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+#inv-clear{background:none;border:0;color:var(--muted);text-decoration:underline;font:inherit;font-size:14px;cursor:pointer}
+/* right column */
+.inv-side{position:sticky;top:92px;display:grid;gap:12px}
+.inv-design{background:#fff;border:1px solid var(--line);border-radius:22px;padding:16px 18px;display:grid;gap:14px}
+.inv-design .lbl{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.inv-tpl{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.inv-tpl button{border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:6px 6px 8px;cursor:pointer;font:inherit;font-size:12.5px;display:grid;gap:6px;justify-items:center;color:var(--ink)}
+.inv-tpl button[aria-pressed=true]{border-color:var(--ink);box-shadow:0 0 0 3px rgba(0,210,76,.35)}
+.inv-tpl svg{width:100%;height:auto;border-radius:6px;background:#f7f6f3}
+.inv-dz{display:grid;grid-template-columns:1fr auto auto;gap:14px;align-items:end}
+.inv-sw{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+.inv-sw button{width:26px;height:26px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line);cursor:pointer}
+.inv-sw button[aria-pressed=true]{box-shadow:0 0 0 2px var(--ink)}
+.inv-sw label{position:relative;width:26px;height:26px;border-radius:50%;background:conic-gradient(red,#ff0,lime,cyan,blue,#f0f,red);cursor:pointer;box-shadow:0 0 0 1px var(--line)}
+.inv-sw input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
+.inv-design select{font:inherit;font-size:14px;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:#fbfaf8}
+.inv-prev{background:#e9e6e0;border-radius:22px;padding:clamp(12px,2vw,22px);max-height:calc(100vh - 290px);min-height:360px;overflow:auto;display:grid;gap:14px}
+.inv-page{width:100%;height:auto;display:block;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.08),0 12px 32px rgba(3,24,14,.12);border-radius:4px}
+.inv-bar{background:var(--ink);color:#fff;border-radius:22px;padding:14px 14px 14px 20px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.inv-bar .tot{margin-right:auto}
+.inv-bar .tot small{display:block;font-size:12px;color:#9fb3a8;letter-spacing:.06em;text-transform:uppercase}
+.inv-bar .tot b{font-size:22px;font-weight:600;letter-spacing:-.01em}
+.inv-bar button{white-space:nowrap;font:inherit;font-size:15px;font-weight:500;border:0;border-radius:99px;padding:13px 20px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+#inv-dl-pdf{background:var(--lime);color:var(--ink)}
+#inv-dl-docx{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.25)}
+.inv-bar button:disabled{opacity:.6;cursor:wait}
+.inv-bar svg{width:18px;height:18px}
+.inv-priv{font-size:13px;color:var(--muted);display:flex;gap:8px;align-items:flex-start;line-height:1.45;padding:0 6px}
+.inv-priv svg{flex:0 0 16px;width:16px;height:16px;margin-top:2px}
+#inv-ts:empty{display:none}
+#inv-msg{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:60;background:#d93025;color:#fff;padding:12px 18px;border-radius:12px;font-size:15px;max-width:min(92vw,460px);box-shadow:0 10px 30px rgba(0,0,0,.2)}
+#inv-sample{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#e8f9ee;border:1px solid #b9f5cc;border-radius:16px;padding:12px 16px;margin-bottom:14px;font-size:15px}
+#inv-sample[hidden]{display:none}
+#inv-sample button{font:inherit;font-size:14px;border:0;border-radius:99px;background:var(--ink);color:#fff;padding:9px 16px;cursor:pointer}
+.inv-mtab{display:none}
+/* dialog */
+#inv-done{margin:auto;border:0;border-radius:28px;padding:0;max-width:min(940px,94vw);width:100%;background:var(--paper);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.35)}
+#inv-done::backdrop{background:rgba(3,24,14,.55);backdrop-filter:blur(3px)}
+.dn{display:grid;grid-template-columns:1.05fr 1fr}
+.dn-l{padding:clamp(22px,3vw,36px)}
+.dn-r{padding:clamp(22px,3vw,36px);background:var(--ink);color:#fff;border-radius:0 28px 28px 0;display:flex;flex-direction:column;gap:14px}
+.dn-ok{display:flex;gap:12px;align-items:center;font-size:22px;font-weight:600;letter-spacing:-.01em}
+.dn-ok i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--lime);font-style:normal;color:var(--ink);font-size:20px}
+.dn-l p.s{color:var(--muted);font-size:14.5px;margin:8px 0 18px;line-height:1.5}
+#inv-optin{display:grid;gap:9px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px}
+#inv-optin h3{font-size:17px;font-weight:600;line-height:1.3}
+#inv-optin p{font-size:14px;color:var(--muted);line-height:1.45;margin-top:-2px}
+#inv-optin input,#inv-optin select{font:inherit;font-size:15px;border:1px solid var(--line);border-radius:11px;padding:11px 12px;background:#fbfaf8;width:100%}
+#inv-optin .two{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+#inv-optin .ck{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--ink2);line-height:1.4}
+#inv-optin .ck input{width:18px;height:18px;flex:0 0 18px;margin-top:1px;accent-color:#03180e}
+#inv-optin button{font:inherit;font-size:15px;font-weight:500;border:0;border-radius:99px;background:var(--ink);color:#fff;padding:13px;cursor:pointer}
+#inv-optin-err{color:#d93025;font-size:13.5px;min-height:1px}
+#inv-optin .hp{position:absolute;left:-5000px}
+#inv-optin-ok{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px;font-size:15px;line-height:1.5}
+.dn-r h3{font-size:20px;font-weight:500;line-height:1.3;letter-spacing:-.01em}
+.dn-r h3 em{font-style:normal;color:var(--lime)}
+.dn-work{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.dn-work a{display:grid;gap:6px;font-size:12.5px;color:#cfdad4}
+.dn-work img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;background:#0d2a1c}
+.dn-r .go{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap}
+.dn-r .go a{flex:1 1 auto;text-align:center;border-radius:99px;padding:12px 16px;font-size:14.5px;font-weight:500}
+.dn-r .go a:first-child{background:var(--lime);color:var(--ink)}
+.dn-r .go a:last-child{border:1px solid rgba(255,255,255,.25)}
+#inv-done-close{position:absolute;top:14px;right:14px;width:38px;height:38px;border-radius:50%;border:0;background:var(--ink);box-shadow:0 0 0 1px rgba(255,255,255,.25);color:#fff;font-size:22px;cursor:pointer;z-index:2}
+/* content */
+.inv-c{max-width:860px}
+.inv-c h2{font-size:clamp(28px,3vw,40px);font-weight:500;letter-spacing:-.02em;line-height:1.15;margin:clamp(48px,6vw,80px) 0 18px}
+.inv-c h3{font-size:20px;font-weight:600;margin:26px 0 8px}
+.inv-c p,.inv-c li{font-size:17.5px;line-height:1.65;color:var(--ink2)}
+.inv-c p+p{margin-top:14px}
+.inv-c ol,.inv-c ul{padding-left:22px;display:grid;gap:8px;margin-top:12px}
+.inv-c table{width:100%;border-collapse:collapse;margin-top:16px;font-size:15.5px;background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.inv-c th,.inv-c td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.inv-c th{background:#f4f2ee;font-weight:600}
+.inv-c .note{background:#fff;border:1px solid var(--line);border-left:4px solid var(--lime);border-radius:14px;padding:16px 18px;margin-top:18px;font-size:16px}
+.inv-tpls{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.inv-tpls div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px}
+.inv-tpls b{display:block;font-size:16px;margin-bottom:4px}
+.inv-tpls span{font-size:14px;color:var(--muted);line-height:1.45;display:block}
+@media (max-width:1060px){
+ #inv{grid-template-columns:1fr}
+ .inv-side{position:static}
+ .inv-prev{max-height:none}
+ .inv-mtab{display:flex;position:sticky;top:64px;z-index:20;background:var(--paper);padding:8px 0;gap:6px}
+ .inv-mtab button{flex:1;font:inherit;font-size:15px;padding:11px;border-radius:99px;border:1px solid var(--line);background:#fff;cursor:pointer}
+ .inv-mtab button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+ body:not([data-inv-view=preview]) .inv-design,body:not([data-inv-view=preview]) .inv-prev{display:none}
+ body[data-inv-view=preview] #inv-form{display:none}
+ .inv-bar{position:sticky;bottom:10px;z-index:20;box-shadow:0 10px 30px rgba(3,24,14,.3)}
+ .dn{grid-template-columns:1fr}.dn-r{border-radius:0 0 28px 28px}
+ .inv-tpls{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+ .inv-g{grid-template-columns:1fr}
+ #inv-items .it{grid-template-columns:1fr 1fr 30px;}
+ #inv-items .it-d{grid-column:1/-1}
+ #inv-items output{grid-column:1/3;text-align:left;padding-top:0}
+ #inv-items .x{grid-row:2;grid-column:3;margin-top:22px}
+ #inv-items .q{grid-column:1}#inv-items .p{grid-column:2}
+ .inv-dz{grid-template-columns:1fr 1fr}.inv-dz>div:first-child{grid-column:1/-1}
+ .inv-bar .tot{flex:1 0 100%}
+ .inv-chips span:nth-child(n+4){display:none}
+ .inv-bar button{padding:12px 14px}
+ .inv-bar button{flex:1;justify-content:center}
+ #inv-optin .two{grid-template-columns:1fr}
+}
+</style>
+
+<section class="hero inv-hero">
+ <div class="wrap top">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/free-tools/">Free Tools</a><span>/</span><span>Invoice Generator</span></nav>
+  <h1 class="h-l">Free Invoice Generator</h1>
+  <p class="lead">The invoice maker for businesses that care how they look. Add your logo and brand colour, pick a template, download a PDF or Word invoice. No sign up, no card, and nothing you type leaves your device.</p>
+  <div class="inv-chips"><span>No sign up</span><span>PDF &amp; Word</span><span>4 templates</span><span>PKR + 20 currencies</span><span>Nothing stored on our side</span></div>
+ </div>
+</section>
+
+<section style="padding-bottom:clamp(40px,6vw,80px)">
+ <div class="wrap">
+  <div class="inv-mtab" role="group" aria-label="Switch view"><button type="button" data-view="edit" aria-pressed="true">1. Fill details</button><button type="button" data-view="preview" aria-pressed="false">2. Design &amp; preview</button></div>
+  <div id="inv" data-leads="https://script.google.com/macros/s/AKfycbzxXJoWIFjgC3vkHPjD8hULkTI7GZZrGoFeuULeVolUNI9fhGg2DP7Lt_m7JjRn-85CKQ/exec" data-sitekey="0x4AAAAAAGcOvSoISdtgpWWo">
+   <form id="inv-form" autocomplete="on" onsubmit="return false">
+    <div id="inv-sample" hidden><span>This is sample data so you can see the design. Edit anything, or</span><button type="button" id="inv-start">Start blank</button></div>
+
+    <div class="inv-card">
+     <h2><i>1</i>Your business</h2>
+     <label class="inv-up" id="inv-logo-box"><input type="file" id="inv-logo" accept="image/png,image/jpeg,image/webp"><span class="pv" id="inv-logo-prev"></span><span><b>Add your logo</b><small>PNG or JPG. Transparent PNG looks best.</small></span><button type="button" class="rm" id="inv-logo-rm">Remove</button></label>
+     <div class="inv-g">
+      <label class="full">Business name<input data-k="from.name" autocomplete="organization" maxlength="120" placeholder="Your business name"></label>
+      <label class="full">Address<textarea data-k="from.addr" rows="2" maxlength="300" placeholder="Street, city, country"></textarea></label>
+      <label>Email<input data-k="from.email" type="email" autocomplete="email" maxlength="120"></label>
+      <label>Phone<input data-k="from.phone" type="tel" autocomplete="tel" maxlength="40"></label>
+      <label>Tax ID (NTN / STRN / VAT)<input data-k="from.tax" maxlength="80"></label>
+      <label>Website<input data-k="from.web" maxlength="120" placeholder="yourbusiness.com"></label>
+     </div>
+    </div>
+
+    <div class="inv-card">
+     <h2><i>2</i>Bill to</h2>
+     <div class="inv-g">
+      <label class="full">Client name<input data-k="to.name" maxlength="120" placeholder="Client or company name"></label>
+      <label class="full">Address<textarea data-k="to.addr" rows="2" maxlength="300"></textarea></label>
+      <label>Email<input data-k="to.email" type="email" maxlength="120"></label>
+      <label>Phone<input data-k="to.phone" type="tel" maxlength="40"></label>
+      <label class="full">Client tax ID (optional)<input data-k="to.tax" maxlength="80"></label>
+     </div>
+    </div>
+
+    <div class="inv-card">
+     <h2><i>3</i>Invoice details</h2>
+     <div class="inv-g">
+      <label>Document type<select data-k="doc.type"><option>Invoice</option><option>Tax Invoice</option><option>Proforma Invoice</option><option>Quotation</option><option>Estimate</option><option>Receipt</option><option>Bill</option></select></label>
+      <label>Number<input data-k="doc.number" maxlength="40"></label>
+      <label>Date<input data-k="doc.date" type="date"></label>
+      <label>Payment terms<select data-k="doc.terms"><option value="0">Due on receipt</option><option value="7">Net 7 days</option><option value="15">Net 15 days</option><option value="30">Net 30 days</option><option value="45">Net 45 days</option><option value="60">Net 60 days</option><option value="custom">Custom date</option></select></label>
+      <label><span id="inv-due-lbl">Due date</span><input data-k="doc.due" type="date"></label>
+      <label>PO / reference (optional)<input data-k="doc.po" maxlength="60"></label>
+     </div>
+    </div>
+
+    <div class="inv-card">
+     <h2><i>4</i>Items</h2>
+     <div id="inv-items"></div>
+     <button type="button" class="inv-add" id="inv-add">+ Add item</button>
+    </div>
+
+    <div class="inv-card">
+     <h2><i>5</i>Currency, tax and discount</h2>
+     <div class="inv-g">
+      <label>Currency<select data-k="cur"><option value="PKR">PKR, Pakistani rupee</option><option value="USD">USD, US dollar</option><option value="EUR">EUR, Euro</option><option value="GBP">GBP, British pound</option><option value="AED">AED, UAE dirham</option><option value="SAR">SAR, Saudi riyal</option><option value="QAR">QAR, Qatari riyal</option><option value="OMR">OMR, Omani rial</option><option value="KWD">KWD, Kuwaiti dinar</option><option value="AUD">AUD, Australian dollar</option><option value="CAD">CAD, Canadian dollar</option><option value="NZD">NZD, New Zealand dollar</option><option value="INR">INR, Indian rupee</option><option value="BDT">BDT, Bangladeshi taka</option><option value="MYR">MYR, Malaysian ringgit</option><option value="SGD">SGD, Singapore dollar</option><option value="CNY">CNY, Chinese yuan</option><option value="JPY">JPY, Japanese yen</option><option value="TRY">TRY, Turkish lira</option><option value="ZAR">ZAR, South African rand</option></select></label>
+      <label>Tax name<input data-k="tax.label" maxlength="30" placeholder="Sales tax, GST or VAT"></label>
+      <label>Tax rate (%)<input data-k="tax.rate" inputmode="decimal" placeholder="e.g. 18"></label>
+      <label>Discount<span style="display:grid;grid-template-columns:1fr 74px;gap:6px"><input data-k="disc.v" inputmode="decimal" placeholder="0"><select data-k="disc.type" aria-label="Discount type"><option value="%">%</option><option value="flat">Flat</option></select></span></label>
+      <label>Shipping / delivery<input data-k="ship" inputmode="decimal" placeholder="0"></label>
+      <label>Amount already paid<input data-k="paid" inputmode="decimal" placeholder="0"></label>
+     </div>
+    </div>
+
+    <div class="inv-card">
+     <h2><i>6</i>How to pay you</h2>
+     <div class="inv-g">
+      <label>Bank name<input data-k="pay.bank" maxlength="80"></label>
+      <label>Account title<input data-k="pay.title" maxlength="80"></label>
+      <label>Account number<input data-k="pay.acct" maxlength="60"></label>
+      <label>IBAN<input data-k="pay.iban" maxlength="60"></label>
+      <label class="full">Other ways to pay (optional)<input data-k="pay.other" maxlength="160" placeholder="JazzCash, Easypaisa, PayPal, Payoneer..."></label>
+     </div>
+    </div>
+
+    <div class="inv-card">
+     <h2><i>7</i>Notes and terms</h2>
+     <div class="inv-g">
+      <label class="full">Notes<textarea data-k="notes" maxlength="500" placeholder="Thank you for your business."></textarea></label>
+      <label class="full">Terms<textarea data-k="terms" maxlength="800" placeholder="Payment due within 15 days. Late payments..."></textarea></label>
+     </div>
+    </div>
+
+    <div class="inv-card">
+     <h2><i>8</i>Signature and stamp</h2>
+     <div class="inv-pad"><canvas id="inv-pad" aria-label="Draw your signature here"></canvas><div class="inv-pad-acts"><span style="margin-right:auto;font-size:13px;color:var(--muted);align-self:center">Draw with your finger or mouse</span><button type="button" id="inv-pad-clear">Clear</button><button type="button" id="inv-pad-use">Use signature</button></div></div>
+     <label class="inv-up" id="inv-sig-box" style="margin-top:12px"><input type="file" id="inv-sig" accept="image/png,image/jpeg,image/webp"><span class="pv" id="inv-sig-prev"></span><span><b>Or upload a signature</b><small>A photo of your signature on white paper works.</small></span><button type="button" class="rm" id="inv-sig-rm">Remove</button></label>
+     <div class="inv-g"><label>Status stamp<select data-k="stamp"><option value="">None</option><option value="PAID">PAID</option><option value="UNPAID">UNPAID</option><option value="OVERDUE">OVERDUE</option></select></label></div>
+    </div>
+    <div class="inv-row"><span class="inv-priv" style="padding:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>Your draft is saved in this browser only.</span><button type="button" id="inv-clear">Clear all</button></div>
+   </form>
+
+   <aside class="inv-side" aria-label="Design and download">
+    <div class="inv-design">
+     <div>
+      <div class="lbl">Template</div>
+      <div class="inv-tpl" role="group" aria-label="Template">
+       <button type="button" data-tpl="lineup" aria-pressed="true"><svg viewBox="0 0 60 78"><rect width="60" height="16" fill="#03180e"/><rect x="6" y="5" width="12" height="6" rx="1" fill="#fff"/><rect x="38" y="5" width="16" height="3" fill="#fff"/><rect x="6" y="24" width="20" height="2" fill="#c9cfcc"/><rect x="34" y="24" width="20" height="2" fill="#c9cfcc"/><rect x="6" y="34" width="48" height="4" fill="#dfe5e2"/><rect x="6" y="42" width="48" height="1" fill="#e3e6e4"/><rect x="6" y="48" width="48" height="1" fill="#e3e6e4"/><rect x="32" y="58" width="22" height="5" rx="1" fill="#03180e"/><rect y="76" width="60" height="2" fill="#03180e"/></svg>Lineup</button>
+       <button type="button" data-tpl="minimal" aria-pressed="false"><svg viewBox="0 0 60 78"><rect x="6" y="6" width="12" height="6" fill="#c9cfcc"/><rect x="34" y="6" width="20" height="5" fill="#03180e"/><rect x="6" y="18" width="48" height=".8" fill="#1b1f1d"/><rect x="6" y="24" width="20" height="2" fill="#c9cfcc"/><rect x="34" y="24" width="20" height="2" fill="#c9cfcc"/><rect x="6" y="35" width="48" height="1" fill="#03180e"/><rect x="6" y="42" width="48" height=".6" fill="#e3e6e4"/><rect x="6" y="48" width="48" height=".6" fill="#e3e6e4"/><rect x="36" y="58" width="18" height="4" fill="#03180e"/></svg>Minimal</button>
+       <button type="button" data-tpl="bold" aria-pressed="false"><svg viewBox="0 0 60 78"><rect width="3" height="78" fill="#03180e"/><rect x="8" y="7" width="30" height="7" fill="#03180e"/><rect x="8" y="22" width="22" height="10" rx="1" fill="#eef1ef"/><rect x="33" y="22" width="22" height="10" rx="1" fill="#eef1ef"/><rect x="8" y="37" width="47" height="4" fill="#03180e"/><rect x="8" y="46" width="47" height="4" fill="#f4f6f5"/><rect x="33" y="58" width="22" height="6" rx="1" fill="#03180e"/></svg>Bold</button>
+       <button type="button" data-tpl="classic" aria-pressed="false"><svg viewBox="0 0 60 78"><rect x="22" y="5" width="16" height="4" fill="#1b1f1d"/><rect x="14" y="11" width="32" height="1.5" fill="#c9cfcc"/><rect x="6" y="16" width="48" height=".8" fill="#03180e"/><rect x="24" y="21" width="12" height="2.5" fill="#03180e"/><rect x="6" y="26" width="48" height="5" fill="none" stroke="#e3e6e4" stroke-width=".6"/><rect x="6" y="38" width="48" height="16" fill="none" stroke="#e3e6e4" stroke-width=".6"/><rect x="6" y="42" width="48" height=".6" fill="#e3e6e4"/><rect x="34" y="58" width="20" height="5" fill="none" stroke="#03180e" stroke-width=".6"/></svg>Classic</button>
+      </div>
+     </div>
+     <div class="inv-dz">
+      <div><div class="lbl">Brand colour</div><div class="inv-sw" role="group" aria-label="Brand colour">
+       <button type="button" data-c="#03180e" style="background:#03180e" aria-label="Deep green"></button><button type="button" data-c="#111827" style="background:#111827" aria-label="Charcoal"></button><button type="button" data-c="#1d4ed8" style="background:#1d4ed8" aria-label="Blue"></button><button type="button" data-c="#0f766e" style="background:#0f766e" aria-label="Teal"></button><button type="button" data-c="#7c3aed" style="background:#7c3aed" aria-label="Purple"></button><button type="button" data-c="#be123c" style="background:#be123c" aria-label="Crimson"></button><button type="button" data-c="#c2410c" style="background:#c2410c" aria-label="Orange"></button><button type="button" data-c="#a16207" style="background:#a16207" aria-label="Gold"></button>
+       <label title="Pick any colour"><span class="sr">Custom colour</span><input type="color" id="inv-color" value="#03180e"></label></div></div>
+      <div><div class="lbl">Font</div><select data-k="design.font" form="inv-form" aria-label="Font"><option value="inter">Inter</option><option value="poppins">Poppins</option><option value="grotesk">Space Grotesk</option><option value="playfair">Playfair Display</option><option value="helvetica">Helvetica</option></select></div>
+      <div><div class="lbl">Paper</div><select data-k="design.size" form="inv-form" aria-label="Paper size"><option value="a4">A4</option><option value="letter">Letter</option></select></div>
+     </div>
+    </div>
+    <div class="inv-prev" id="inv-pages" aria-live="polite"><p style="color:var(--muted);text-align:center;align-self:center">Loading preview...</p></div>
+    <div class="inv-bar">
+     <div class="tot"><small>Total</small><b id="inv-sum">PKR 0.00</b></div>
+     <button type="button" id="inv-dl-pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download PDF</button>
+     <button type="button" id="inv-dl-docx">Word</button>
+    </div>
+    <div id="inv-ts"></div>
+    <p class="inv-priv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>Your invoice is created on your device. We never see your client's details or amounts. Protected from bots by Cloudflare.</p>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<div id="inv-msg" role="alert" hidden></div>
+
+<dialog id="inv-done" aria-labelledby="dn-t">
+ <button type="button" id="inv-done-close" aria-label="Close">&times;</button>
+ <div class="dn">
+  <div class="dn-l">
+   <div class="dn-ok" id="dn-t"><i>&#10003;</i>Your invoice is downloaded</div>
+   <p class="s">Saved as <b id="inv-done-file"></b>. Your next number is ready: <b id="inv-done-next"></b>. Nothing you typed was sent anywhere.</p>
+   <form id="inv-optin" novalidate>
+    <h3>Want more clients, not just more invoices?</h3>
+    <p>Leave your details and we will send you one free, honest review of your brand and social media. Optional, and only if you tick the box.</p>
+    <input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="two"><input name="name" placeholder="Your name" autocomplete="name" maxlength="80" aria-label="Your name"><input name="business" placeholder="Business name" autocomplete="organization" maxlength="100" aria-label="Business name"></div>
+    <input name="contact" placeholder="WhatsApp number or email" maxlength="100" aria-label="WhatsApp number or email">
+    <div class="two"><input name="city" placeholder="City" autocomplete="address-level2" maxlength="60" aria-label="City"><select name="industry" aria-label="Industry"><option value="">Your industry</option><option>Restaurant or food</option><option>Retail or ecommerce</option><option>Real estate</option><option>Education</option><option>Solar or energy</option><option>Health or beauty</option><option>Services or agency</option><option>Manufacturing</option><option>Freelancer</option><option>Other</option></select></div>
+    <label class="ck"><input type="checkbox" name="consent" value="yes">Yes, Digital Lineup can contact me about my brand. I can opt out any time.</label>
+    <div id="inv-ts-slot"></div>
+    <p id="inv-optin-err" role="alert"></p>
+    <button type="submit">Send</button>
+   </form>
+   <div id="inv-optin-ok" hidden><b>Thank you.</b> A person from our team will message you within one working day. No spam, ever.</div>
+  </div>
+  <div class="dn-r">
+   <h3>Made by the team that builds brands like <em>these</em>.</h3>
+   <div class="dn-work">
+    <a href="/work/capxa.html"><img src="/work/assets/img/capxa-01-640.webp" alt="Capxa brand identity by Digital Lineup" loading="lazy" width="640" height="800">Capxa</a>
+    <a href="/work/lume.html"><img src="/work/assets/img/lume-03-640.webp" alt="Lume Beauty Studio branding by Digital Lineup" loading="lazy" width="640" height="800">Lume Beauty Studio</a>
+    <a href="/work/shangrilla-bakers.html"><img src="/work/assets/img/bakers-03-640.webp" alt="Shangrilla Cuisine Bakers food photography by Digital Lineup" loading="lazy" width="640" height="800">Shangrilla Bakers</a>
+   </div>
+   <p style="color:#cfdad4;font-size:14.5px;line-height:1.5">Branding, social media, photography and ads for brands in Pakistan and worldwide, from our studio in Multan.</p>
+   <div class="go"><a href="/work/">See our work</a><a href="https://wa.me/923009590042?text=Hi%20Digital%20Lineup%2C%20I%20used%20your%20free%20invoice%20generator%20and%20want%20to%20talk%20about%20my%20brand." target="_blank" rel="noopener">WhatsApp us</a></div>
+  </div>
+ </div>
+</dialog>
+
+<section>
+ <div class="wrap inv-c">
+  <h2>How to make an invoice in 60 seconds</h2>
+  <ol>
+   <li><b>Add your business details and logo.</b> They stay saved in your browser, so next time you only fill in the client.</li>
+   <li><b>Add who you are billing.</b> Client name, address and, if they need it, their tax ID.</li>
+   <li><b>Set the number, date and payment terms.</b> Choose Net 15 or Net 30 and the due date fills itself in.</li>
+   <li><b>List what you sold.</b> One line per product or service, with quantity and rate. Totals update as you type.</li>
+   <li><b>Add tax, discount or delivery.</b> Pick your currency, then add sales tax, GST or VAT at your rate.</li>
+   <li><b>Choose a template and your brand colour.</b> The preview on the right is exactly what you will download.</li>
+   <li><b>Download PDF or Word.</b> Send the PDF to your client. The next invoice number is ready for next time.</li>
+  </ol>
+
+  <h2>What a professional invoice should include</h2>
+  <p>Clients pay faster when an invoice answers every question before they ask it. This invoice maker has a field for each of these:</p>
+  <ul>
+   <li><b>A unique invoice number</b>, so both sides can refer to it in payments and accounts.</li>
+   <li><b>Invoice date and due date</b>, or clear payment terms like Net 15.</li>
+   <li><b>Your business name, address and contact details</b>, plus your tax registration number if you have one.</li>
+   <li><b>Your client's name and address.</b></li>
+   <li><b>An itemised list</b> of products or services, with quantity, rate and line total.</li>
+   <li><b>Subtotal, discount, tax and the total due</b>, with the currency clearly shown.</li>
+   <li><b>How to pay you</b>: bank, account title, account number or IBAN, and any wallets you accept.</li>
+   <li><b>Terms and a thank-you note.</b> Late payment terms belong here, not in a follow-up message.</li>
+  </ul>
+
+  <h2>Four invoice templates, your brand colour</h2>
+  <p>Every template takes your logo, any brand colour and one of five fonts. Pick the one that matches how your business presents itself.</p>
+  <div class="inv-tpls">
+   <div><b>Lineup</b><span>A solid brand-colour header and a coloured total. Confident and modern.</span></div>
+   <div><b>Minimal</b><span>Lots of white space, fine lines, colour only where it matters.</span></div>
+   <div><b>Bold</b><span>Large title, colour side bar and filled table header. Hard to ignore.</span></div>
+   <div><b>Classic</b><span>Centred letterhead, ruled lines and a boxed table. Formal and timeless.</span></div>
+  </div>
+
+  <h2>Invoice, quotation, proforma or receipt?</h2>
+  <table>
+   <thead><tr><th>Document</th><th>When to use it</th></tr></thead>
+   <tbody>
+    <tr><td>Quotation or estimate</td><td>Before the work starts, to agree a price. Shows a total and a Valid until date.</td></tr>
+    <tr><td>Proforma invoice</td><td>Before delivery, often so the client can arrange payment or an import permit.</td></tr>
+    <tr><td>Invoice</td><td>After you deliver, to request payment. Shows the balance due and the due date.</td></tr>
+    <tr><td>Tax invoice</td><td>An invoice from a registered business that shows the tax charged, for the buyer's tax records.</td></tr>
+    <tr><td>Receipt</td><td>After you are paid, as proof of payment.</td></tr>
+   </tbody>
+  </table>
+
+  <h2>Making a sales tax invoice in Pakistan</h2>
+  <p>If you are registered for sales tax, Section 23 of the Sales Tax Act, 1990 lists what a tax invoice has to show. In short: your name, address and registration number, the buyer's name, address and registration number, the invoice date and serial number, a description and quantity of the goods, the value without tax, the sales tax amount and the value including tax.</p>
+  <p>To set that up here, choose <b>Tax Invoice</b> as the document type, put your NTN or STRN in your tax ID field and the buyer's in theirs, then enter the sales tax name and rate. The standard rate has been 18%, but rates and rules change with each budget, and some sectors and provinces use different rates, so confirm yours with <a href="https://www.fbr.gov.pk/" target="_blank" rel="noopener" style="text-decoration:underline">FBR</a> or your tax adviser.</p>
+  <p class="note">Some businesses must issue invoices through FBR's integrated e-invoicing or POS system. If that applies to you, use the FBR system for those invoices. This free tool is for standard invoices, quotations and receipts.</p>
+
+  <h2>Your data stays with you</h2>
+  <p>Most free invoice makers ask you to sign up, then keep your clients and amounts on their servers. This one does not. The invoice is put together inside your browser and the PDF or Word file is created on your device. We cannot see your invoices. A draft is kept in your browser so you do not have to retype your business details, and Clear all removes it.</p>
+  <p>The tool is protected by Cloudflare's human check, so bots cannot misuse it. It is built and maintained by <a href="/about/" style="text-decoration:underline">Digital Lineup</a>, a branding and digital marketing studio in Multan, Pakistan. If your invoices look this good, your brand should too: see our <a href="/branding-agency/" style="text-decoration:underline">branding</a> and <a href="/social-media-marketing-agency/" style="text-decoration:underline">social media</a> work.</p>
+ </div>
+</section>
+<script src="/free-tools/assets/invoice.js?v=20261202a" defer></script>
