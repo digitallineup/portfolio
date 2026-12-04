@@ -3,6 +3,7 @@ title: Product Photography in Pakistan: How a Retail Shop Can Look Like a Design
 seo_title: Product Photography in Pakistan for Retail Shops
 description: Product photography in Pakistan for retail shops: how we shot sanitaryware, ACs and batteries so a local store looks premium on social, in ads and online.
 date: 2026-10-28
+updated: 2026-12-04
 cover: /blog/covers/product-photography-in-pakistan.jpg
 cover_alt: Hamid Enterprises sanitaryware photographed by Digital Lineup: a basin, a vessel sink and a wall-hung commode on a deep blue plinth
 tags: Product photography, Retail, Pakistan, Case study
@@ -12,10 +13,10 @@ Walk into any market in Multan and you will find ten shops selling nearly the sa
 
 When products look alike, presentation decides which one feels premium. I have watched this play out across our studio work for a sanitaryware and tiles retailer, an electronics store and a battery brand. Here is how we approach product photography for a retail shop, with the real work behind it.
 
-<div class="panel"><h2>Our product work in numbers</h2><p>From the Hamid Enterprises case study and our product photography service.</p>
+<div class="panel"><h2>Our product work in numbers</h2><p>From our case studies and the product photography service page.</p>
 <div class="tiles">
 <div class="tile g"><small>Studio output</small><b>1,000+</b><span>assets across four years of client work</span></div>
-<div class="tile"><small>Product categories</small><b>5</b><span>energy, appliances, sanitaryware, packaging, food</span></div>
+<div class="tile"><small>Campaign reach</small><b>100M+</b><span>views across the campaigns our visuals ran in</span></div>
 <div class="tile"><small>Hamid Enterprises</small><b>4</b><span>product films plus 9 posters</span></div>
 <div class="tile"><small>Shan Electronics</small><b>41</b><span>posters and campaign pieces</span></div>
 </div></div>
@@ -29,6 +30,10 @@ Yes, if you sell on social media, WhatsApp or a website. Online, nobody can touc
 ### What is the difference between a packshot and a lifestyle product photo?
 
 A packshot is the product alone on white or a seamless colour, shot at consistent angles for catalogues, marketplaces and price lists. A lifestyle photo places the product in a real room, a hand or a moment, so the buyer can picture owning it. Good retail content uses both.
+
+### Should products be shot in a studio or in my showroom?
+
+Both work. Hamid Enterprises' sanitary range and Shan Electronics' appliances were shot at our studio in Multan, where the light is controlled and every product gets the same recipe. Heavy or installed items, and factory machinery, are better shot on location in your showroom or plant.
 
 ### Can brands outside Pakistan get product photography done in Multan?
 
@@ -69,17 +74,23 @@ We also made posters for the dates that matter to Pakistani audiences, such as a
 <div class="step"><i>06</i><b>Catalogue sets</b><span>The whole range shot to one recipe, ready for brochures and your website</span></div>
 </div></div>
 
-You do not need all six on day one. For most retailers I would start with packshots of the best sellers, two or three lifestyle scenes and one short product film. That is enough for a month of posts and your first ads.
+You do not need all six on day one. For most retailers I would start with packshots of the best sellers, two or three lifestyle scenes and one short product film. That is enough for a month of posts and your first ads. If you sell on Daraz or Shopify, add the white background set early: those listings live or die on a clean, consistent first image.
 
 ## Same idea, different shelves
 
-The approach is not specific to bathrooms. The same thinking runs through our other product clients.
+The approach is not specific to bathrooms. Across five categories so far (energy, appliances, sanitaryware, packaging and food), the same thinking runs through every product client.
 
-**Shan Electronics, Multan.** An electronics store selling ACs, ovens, TVs and washing machines. Instead of posting supplier images, we placed the products into Multan's own streets and skyline, so a price post reads like a campaign. Summer heat campaigns and wedding season packages run on the same look. The case study holds 41 posters and campaign pieces.
+**Shan Electronics, Multan.** An electronics store selling ACs, ovens, TVs and washing machines. Instead of posting supplier images, we placed the products into Multan's own streets and skyline, so a price post reads like a campaign. Summer heat campaigns and wedding season packages run on the same look, fronted by the Shan mascot. The [Shan Electronics case study](/work/shan-electronics.html) holds 41 posters and campaign pieces and 3 films, and the mascot story is in our post on [brand mascot design in Pakistan](/blog/brand-mascot-design-in-pakistan/).
 
-**Apex Solar.** Lithium batteries from 1300W to 16kW. Here the problem was a range of models that could easily look like different companies. We built a product design system: one sunlit room and one layout, so every model looks like the same trusted brand.
+**Apex Solar.** Lithium batteries from 1300W to 16kW. Here the problem was a range of models that could easily look like different companies. We built a product design system: one sunlit room and one layout, so every model looks like the same trusted brand. Those product visuals then sat alongside the creator films in their ads, where one creator film ad alone reached 7.1M video views. The creator side is covered in [influencer marketing in Pakistan](/blog/influencer-marketing-in-pakistan/).
 
 **Shangrilla Can Cake.** Food packaging is product photography too. Short films like the spoon test and "pick a flavour" were shot on the same set as the stills, which is the cheapest way to get reels and photos from one day.
+
+## Where product photos earn their money: ads
+
+A product library is not just for the feed. The same packshots and scenes become your ad creative, and that is where they pay for themselves. On the accounts we manage, the posters, offers and films in the ads come from our own designers and crew, and we test new hooks every seven days.
+
+The practical lesson: shoot with ads in mind. Leave space above the product for a headline, grab a vertical frame of every hero shot for stories and reels, and film a five second reveal while the light is set. When the ads team asks for a new variation next week, you already have it. Our [Meta ads service](/meta-ads-agency/) shows how those creatives are run against one agreed goal, and our [video production](/video-production-company/) page covers the films.
 
 ## How we run a product shoot, step by step
 
@@ -110,9 +121,10 @@ The test shot is the step I would never skip. It costs very little and it settle
 - **Presentation decides premium.** When products look alike, the photo is the difference.
 - **Shoot to one recipe.** Consistent angles and lighting turn a shop into a brand.
 - **Mix packshots, scenes and films.** Each does a different job in the funnel.
+- **Shoot for the ads, not just the feed.** Vertical frames, headline space and a short reveal film on every hero product.
 - **Write copy for the buyer's home.** Hamid's posters talk about bathrooms and choices, not model numbers.
 - **Approve a test shot first.** It saves the whole shoot.
 
-Our full range, the product films and the process are on the [product photography service page](/product-photography/). If the photos are going into a bigger brand refresh, our guide to [brand identity design in Pakistan](/blog/brand-identity-design-in-pakistan/) covers the system they should sit inside.
+Our full range, the product films and the process are on the [product photography service page](/product-photography/). Manufacturers who also need factory films and B2B content should look at our [marketing for manufacturers](/marketing-for-manufacturers/) page. If the photos are going into a bigger brand refresh, our guide to [brand identity design in Pakistan](/blog/brand-identity-design-in-pakistan/) covers the system they should sit inside, and if they are going onto a new site, [Webflow vs WordPress in Pakistan](/blog/webflow-vs-wordpress-in-pakistan/) will help you pick the platform.
 
 If you run a retail shop or a product brand and your feed looks like everyone else's, message us on WhatsApp. I am happy to look at your current photos and tell you what I would shoot first.

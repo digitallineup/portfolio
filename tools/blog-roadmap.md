@@ -16,6 +16,7 @@ Status: [ ] todo, [x] published (add the date and slug)
 
 - [ ] Food photography for restaurants in Pakistan (keywords: food photography in Pakistan, food photography Multan, menu photography). Data: tools/services/food-photography.html (100+ dishes for one group, 3 kitchens), work/shangrilla-gardens.html (46 pieces, 5 branch deal campaigns, 7 food films), Shangrilla Meta ads data on meta-ads.html.
 - [ ] How we grew a Facebook page to 150K followers in Pakistan (keywords: grow Facebook page Pakistan, social media management Pakistan). Data: Solar Mandee 150K+ followers in 8 months, 3.5M+ reach, 29,700 page follows from ads at Rs 0.93 each (social-media-management.html, meta-ads.html), Shangrilla Gardens 12 posts a month. Needs Ali to confirm what content Solar Mandee ran.
+- [ ] (proposed 4 Dec) How to make an invoice in Pakistan, with sales tax, NTN and PKR (keywords: invoice format Pakistan, free invoice generator, invoice maker). Data: tools/services/invoice-generator.html (4 templates, 20 currencies, PDF and Word, quotation/receipt modes, nothing stored). Links to /free-tools/invoice-generator/. Needs Ali's OK since it is a tool post, not a case study.
 
 ## Needs data from Ali (do not publish until confirmed)
 
@@ -28,6 +29,7 @@ Status: [ ] todo, [x] published (add the date and slug)
 
 ## Published
 
+- 2026-12-04 no new post (queue empty, three proposed topics await Ali's OK). Friday refresh: product-photography-in-pakistan tightened, 100M+ campaign views tile, studio vs showroom quick answer, Shan 3 films and mascot, Apex 7.1M creator film ad views, new "photos earn their money in ads" section, Daraz/Shopify note, links to brand-mascot, influencer and Webflow vs WordPress posts, /meta-ads-agency/, /video-production-company/, /marketing-for-manufacturers/, /work/shan-electronics.html.
 - 2026-11-27 no new post (queue empty, the two proposed topics still await Ali's OK). Friday refresh: brand-identity-design-in-pakistan tightened, Shan Electronics section added (41 campaign pieces, 3 films on one identity), overseas-client quick answer, links to restaurant-branding, beauty-salon-branding and brand-mascot posts, /branding-agency/, /marketing-for-restaurants/, /social-media-marketing-agency/, /meta-ads-agency/.
 - 2026-11-20 no new post (queue empty). Friday refresh: admissions-marketing-in-pakistan tightened, 30,000+ conversations across accounts and Grip Institute first-ad result added, links to influencer marketing and Eid posts, /influencer-marketing-agency/ and /video-production-company/.
 - [x] 2026-11-18 eid-campaign-ideas-for-pakistani-brands (primary keyword: Eid campaign ideas for Pakistani brands; related: Eid social media posts, Eid ul Adha marketing, Ramadan marketing, Eid gift box campaign, WhatsApp ads for Eid; data: Shangrilla Cuisine Bakers Eid ul Adha film, Shangrilla Ramadan video and 27 Meta campaigns, Taimoor Cattle Farm WhatsApp ads from meta-ads service page)
