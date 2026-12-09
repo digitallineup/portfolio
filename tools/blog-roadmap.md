@@ -14,11 +14,13 @@ Status: [ ] todo, [x] published (add the date and slug)
 
 ## Proposed by the Friday 20 Nov run (move to Queue to approve; not published until Ali OKs)
 
-- [ ] Food photography for restaurants in Pakistan (keywords: food photography in Pakistan, food photography Multan, menu photography). Data: tools/services/food-photography.html (100+ dishes for one group, 3 kitchens), work/shangrilla-gardens.html (46 pieces, 5 branch deal campaigns, 7 food films), Shangrilla Meta ads data on meta-ads.html.
+- [x] (published 2026-12-09, see Published) Food photography for restaurants in Pakistan (keywords: food photography in Pakistan, food photography Multan, menu photography). Data: tools/services/food-photography.html (100+ dishes for one group, 3 kitchens), work/shangrilla-gardens.html (46 pieces, 5 branch deal campaigns, 7 food films), Shangrilla Meta ads data on meta-ads.html.
 - [ ] How we grew a Facebook page to 150K followers in Pakistan (keywords: grow Facebook page Pakistan, social media management Pakistan). Data: Solar Mandee 150K+ followers in 8 months, 3.5M+ reach, 29,700 page follows from ads at Rs 0.93 each (social-media-management.html, meta-ads.html), Shangrilla Gardens 12 posts a month. Needs Ali to confirm what content Solar Mandee ran.
 - [ ] (proposed 4 Dec) How to make an invoice in Pakistan, with sales tax, NTN and PKR (keywords: invoice format Pakistan, free invoice generator, invoice maker). Data: tools/services/invoice-generator.html (4 templates, 20 currencies, PDF and Word, quotation/receipt modes, nothing stored). Links to /free-tools/invoice-generator/. Needs Ali's OK since it is a tool post, not a case study.
 
 ## Needs data from Ali (do not publish until confirmed)
+
+- Monexa: Ali asked for a post on 9 Dec; nothing about Monexa is in the repo yet (what it is, what we did, visuals, results).
 
 - Social media management cost in Pakistan (our real package prices).
 - Facebook ads cost per lead / per follower in Pakistan (Apex numbers to confirm).
@@ -28,6 +30,11 @@ Status: [ ] todo, [x] published (add the date and slug)
 /multan/, /marketing-for-restaurants/, /marketing-for-solar-companies/, /marketing-for-schools/, /marketing-for-manufacturers/, /outsource-social-media-management/, /ali-hannan-siddique/. Link new posts to the matching one. Service pages moved: /services/<x>/ is now /social-media-marketing-agency/, /meta-ads-agency/, /video-production-company/, /branding-agency/, /food-photography/, /product-photography/, /influencer-marketing-agency/, /website-design-agency/, hub /digital-marketing-services/.
 
 ## Published
+
+- [x] 2026-12-09 food-photography-for-restaurants-in-pakistan (Ali asked for 3 posts today in chat; primary keyword: food photography for restaurants in Pakistan; related: restaurant food photography, menu photography, Shangrilla Gardens & BBQ photos, food photography Multan; data: food-photography service page, Shangrilla Gardens and Bakers case studies, Shangrilla Meta ads data)
+- [x] 2026-12-09 brand-identity-vs-brand-image (primary keyword: brand identity vs brand image; related: branding in Multan, branding agency in Multan, agency branding, top branding agency in Pakistan; data: Spice & Grill, Lume, Shan Electronics, Capxa case studies, branding-identity service page)
+- [x] 2026-12-09 how-to-start-a-digital-marketing-agency-in-pakistan (primary keyword: how to start a digital marketing agency in Pakistan; related: Ali Hannan Siddique, Digital Lineup founder, Pakistani Hero feature; data: llms-intro.md, founder page, Pakistani Hero article of 4 Dec 2026, attributed)
+- 2026-12-09 on-page: Shangrilla Gardens case study title now "Shangrilla Gardens & BBQ Photos and Food Films" (GSC query); solar industry page seo_title now leads with "Solar Meta Ads" (GSC query "solar meta ads agency").
 
 - 2026-12-04 no new post (queue empty, three proposed topics await Ali's OK). Friday refresh: product-photography-in-pakistan tightened, 100M+ campaign views tile, studio vs showroom quick answer, Shan 3 films and mascot, Apex 7.1M creator film ad views, new "photos earn their money in ads" section, Daraz/Shopify note, links to brand-mascot, influencer and Webflow vs WordPress posts, /meta-ads-agency/, /video-production-company/, /marketing-for-manufacturers/, /work/shan-electronics.html.
 - 2026-11-27 no new post (queue empty, the two proposed topics still await Ali's OK). Friday refresh: brand-identity-design-in-pakistan tightened, Shan Electronics section added (41 campaign pieces, 3 films on one identity), overseas-client quick answer, links to restaurant-branding, beauty-salon-branding and brand-mascot posts, /branding-agency/, /marketing-for-restaurants/, /social-media-marketing-agency/, /meta-ads-agency/.
