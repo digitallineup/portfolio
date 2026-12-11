@@ -20,8 +20,6 @@ Status: [ ] todo, [x] published (add the date and slug)
 
 ## Needs data from Ali (do not publish until confirmed)
 
-- Monexa: Ali asked for a post on 9 Dec; nothing about Monexa is in the repo yet (what it is, what we did, visuals, results).
-
 - Social media management cost in Pakistan (our real package prices).
 - Facebook ads cost per lead / per follower in Pakistan (Apex numbers to confirm).
 - Founder story: Ali Hannan Siddique (waiting on his history, photos, links). Will be a page at /ali-hannan-siddique/ plus one long post.
@@ -31,6 +29,7 @@ Status: [ ] todo, [x] published (add the date and slug)
 
 ## Published
 
+- [x] 2026-12-11 fintech-branding-in-pakistan (Ali asked for a Monexa post on 9 Dec; Monexa case study added the same day; primary keyword: fintech branding in Pakistan; related: SaaS branding, brand identity for fintech, fintech logo design, branding for software companies, SaaS brand identity; data: work/monexa.html, branding-identity service page. Friday refresh: linkedin-marketing-in-pakistan tightened, Rainbow 21 posts + 10-slide carousel split, new quick answer and "one shoot, many posts" section with Boota Brothers data (4 mills, 32 sec website film), B2B software paragraph, links to corporate video, fintech branding and brand identity vs image posts, /video-production-company/, /product-photography/, /website-design-agency/, /branding-agency/, /work/boota-brothers.html)
 - [x] 2026-12-09 food-photography-for-restaurants-in-pakistan (Ali asked for 3 posts today in chat; primary keyword: food photography for restaurants in Pakistan; related: restaurant food photography, menu photography, Shangrilla Gardens & BBQ photos, food photography Multan; data: food-photography service page, Shangrilla Gardens and Bakers case studies, Shangrilla Meta ads data)
 - [x] 2026-12-09 brand-identity-vs-brand-image (primary keyword: brand identity vs brand image; related: branding in Multan, branding agency in Multan, agency branding, top branding agency in Pakistan; data: Spice & Grill, Lume, Shan Electronics, Capxa case studies, branding-identity service page)
 - [x] 2026-12-09 how-to-start-a-digital-marketing-agency-in-pakistan (primary keyword: how to start a digital marketing agency in Pakistan; related: Ali Hannan Siddique, Digital Lineup founder, Pakistani Hero feature; data: llms-intro.md, founder page, Pakistani Hero article of 4 Dec 2026, attributed)

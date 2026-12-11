@@ -3,6 +3,7 @@ title: LinkedIn Marketing in Pakistan: How We Made a Packaging Manufacturer Wort
 seo_title: LinkedIn Marketing in Pakistan for B2B Companies
 description: LinkedIn marketing in Pakistan for B2B companies: the post formats, carousel ideas and factory content we built for a flexible packaging manufacturer.
 date: 2026-10-30
+updated: 2026-12-11
 cover: /blog/covers/linkedin-marketing-in-pakistan.jpg
 cover_alt: Three LinkedIn posts Digital Lineup designed for Rainbow Printing Solutions: a packaging myth, a 40 meters lamination post and a brand red colour quiz
 tags: LinkedIn, B2B, Social media, Case study
@@ -14,7 +15,7 @@ We have run content for Rainbow Printing Solutions, a flexible packaging manufac
 
 <div class="panel"><h2>The Rainbow Printing work in numbers</h2><p>From the Rainbow Printing Solutions case study.</p>
 <div class="tiles">
-<div class="tile g"><small>On the case study</small><b>31</b><span>posts and carousel slides</span></div>
+<div class="tile g"><small>On the case study</small><b>31</b><span>pieces: 21 social posts and a 10-slide carousel</span></div>
 <div class="tile"><small>Playbook carousel</small><b>10</b><span>slides on making B2B content interesting</span></div>
 <div class="tile"><small>Motion films</small><b>2</b><span>a B2B ideas film and a 3D particles film</span></div>
 <div class="tile"><small>Timeline</small><b>2025 to 2026</b><span>LinkedIn, Instagram and event branding</span></div>
@@ -33,6 +34,10 @@ Post the buyer's problem first and your machine second. The formats that work fo
 ### Are LinkedIn carousels still worth making for B2B?
 
 Yes. A carousel lets you explain a process step by step, and every swipe keeps the buyer with your brand a little longer. Our ten-slide B2B playbook carousel for Rainbow Printing is built exactly that way: one hook, one idea per slide, and a clear ask at the end.
+
+### Where does good B2B LinkedIn content come from?
+
+From one proper shoot at the plant. A day of drone, floor and lab footage plus product photography gives you months of posts, short films and carousel backgrounds. That is how we plan it for manufacturers like Boota Brothers Flour Mills and Rainbow Printing.
 
 ## Why most B2B company pages in Pakistan get ignored
 
@@ -101,13 +106,21 @@ Every post carries the same visual system: the brand red, a black or clean white
 
 **Stock photos of factories that are not yours.** Buyers can tell. Your real floor, your real lab and your real people are more convincing, even if the lighting is not perfect. Better still, get them shot properly.
 
-**No video.** A ten second clip of a press running or a pouch being sealed does more than three paragraphs about capacity. That is why Rainbow's feed includes two motion films, one of them a 3D particles film that makes printing look cinematic.
+**No video.** A ten second clip of a press running or a pouch being sealed does more than three paragraphs about capacity. Rainbow's feed includes two motion films, one a 3D particles film that makes printing look cinematic.
 
 **Treating the page as a noticeboard.** A post with no point of view gets no reaction. Every post should teach, prove or ask something.
 
-## For manufacturers and exporters
+## Where the content comes from: one shoot, many posts
 
-If you run a mill, a factory or a printing business, the LinkedIn work above is one part of a bigger package: plant films, product photography and a website buyers trust. It is all on [marketing for manufacturers and B2B](/marketing-for-manufacturers/).
+The best LinkedIn pages for manufacturers are not written at a desk. They are cut from real footage. For Boota Brothers Flour Mills, a Punjab flour milling group, our crew ran an on-site drone and video shoot across 4 mills, then built a Webflow site and a 32 second vertical website film from the same material. The full plan is in [corporate video production in Multan](/blog/corporate-video-production-in-multan/) and on the [Boota Brothers case study](/work/boota-brothers.html).
+
+That is the model to copy. One shoot day covering the plant from the air, the line in motion, the lab and the people gives you a hero film for the website, short cuts for LinkedIn, and stills for carousels and certification posts. Our [video production](/video-production-company/) and [product photography](/product-photography/) teams plan the shoot around the content calendar, so nothing filmed goes unused.
+
+## For manufacturers, exporters and B2B software
+
+If you run a mill, a factory or a printing business, the LinkedIn work above is one part of a bigger package: plant films, product photography and a [website](/website-design-agency/) buyers trust. It is all on [marketing for manufacturers and B2B](/marketing-for-manufacturers/).
+
+The same trust problem applies to B2B software. A finance manager judges a lending app the way a procurement manager judges a supplier: does it look exact and serious? Our post on [fintech branding in Pakistan](/blog/fintech-branding-in-pakistan/) shows how we built that feeling into the Monexa identity, from the logo to the dashboard.
 
 ## What to take away
 
@@ -116,7 +129,8 @@ If you run a mill, a factory or a printing business, the LinkedIn work above is 
 - **Make proof look premium.** A certificate designed like an ad gets more attention than a scan.
 - **Use carousels to teach one idea** with a hook, one point per slide and a clear ask.
 - **Film the factory.** Your production floor is the content your competitors are not posting.
+- **Shoot once, post for months.** Plan one plant shoot around the content calendar.
 
-We run this kind of content as part of our [social media management service](/social-media-marketing-agency/), with design, reels and reporting from one team in Multan. If your page also needs a stronger visual system first, our guide to [brand identity design in Pakistan](/blog/brand-identity-design-in-pakistan/) covers how we build one.
+We run this kind of content as part of our [social media management service](/social-media-marketing-agency/), with design, reels and reporting from one team in Multan. If your page also needs a stronger visual system first, our guide to [brand identity design in Pakistan](/blog/brand-identity-design-in-pakistan/) covers how we build one, [brand identity vs brand image](/blog/brand-identity-vs-brand-image/) explains why consistency matters more than the logo, and our [branding agency](/branding-agency/) page shows the brand books.
 
 If you run a manufacturing or B2B company and your LinkedIn page is mostly greetings, message us on WhatsApp. I am happy to look at your last ten posts and tell you what I would post next.
