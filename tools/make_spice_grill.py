@@ -117,7 +117,7 @@ hero = '''<section class="chero"><div class="wrap">
       <p class="lead">A desi restaurant in DHA Multan, built by us from the first sketch. We made the brand and the menu, then shoot the food, film the reels and run the feed with copy people quote back at the counter.</p>
       <div class="serv"><span>Brand identity</span><span>Menu design</span><span>Food photography</span><span>Reels</span><span>Social media management</span></div>
     </div>
-    <div class="cm"><img fetchpriority="high" src="/work/assets/img/spicegrill-01-960.webp" alt="Spice and Grill biryani poster" srcset="''' + srcset('/work/assets/img/spicegrill-01') + '''" sizes="(max-width: 760px) 60vw, 33vw" width="1200" height="1500" decoding="async"></div>
+    <div class="cm"><img fetchpriority="high" src="/work/assets/img/spicegrill-08-960.webp" alt="Nashta E Khaas by Spice and Grill breakfast poster" srcset="''' + srcset('/work/assets/img/spicegrill-08') + '''" sizes="(max-width: 760px) 60vw, 33vw" width="1200" height="1500" decoding="async"></div>
   </div>
   <div class="stats"><div class="st"><b>29</b><span>posts, carousels and menu pages on this page</span></div><div class="st"><b>4</b><span>reels and brand films</span></div><div class="st"><b>1</b><span>brand book, cover to cover</span></div></div>
   <nav class="jump" aria-label="Jump to section"><a href="#menu-posts">Menu posts</a><a href="#breakfast">Breakfast launch</a><a href="#platters">Platters</a><a href="#films">Reels</a><a href="#brand">Brand &amp; menu</a></nav>
@@ -145,7 +145,7 @@ head = re.sub(r'(<meta name="description" content=")[^"]*', r'\g<1>' + DESC, hea
 head = re.sub(r'(<meta property="og:description" content=")[^"]*', r'\g<1>' + DESC, head)
 head = re.sub(r'(<meta property="og:title" content=")[^"]*', r'\g<1>' + TITLE, head)
 head = head.replace('https://digitallineup.com/work/shangrilla-gardens.html', URL)
-head = re.sub(r'(<meta property="og:image" content=")[^"]*', r'\g<1>https://digitallineup.com/work/assets/img/spicegrill-01.jpg', head)
+head = re.sub(r'(<meta property="og:image" content=")[^"]*', r'\g<1>https://digitallineup.com/work/assets/img/spicegrill-08.jpg', head)
 crumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://digitallineup.com/"},
     {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://digitallineup.com/work/"},
@@ -155,7 +155,7 @@ vids = [('spice-grill-making', 'Kitchen fire making film'), ('spice-grill-handi'
 cw = {"@context": "https://schema.org", "@type": "CreativeWork", "name": "Spice & Grill case study", "url": URL,
       "description": html.unescape(DESC), "creator": {"@id": "https://digitallineup.com/#org"},
       "keywords": "restaurant branding, menu design, restaurant food photography, social media management for restaurants, restaurant marketing Multan, food reels",
-      "image": "https://digitallineup.com/work/assets/img/spicegrill-01.jpg",
+      "image": "https://digitallineup.com/work/assets/img/spicegrill-08.jpg",
       "video": [{"@type": "VideoObject", "name": f"Spice & Grill: {t}", "description": f"{t} for Spice & Grill by Digital Lineup.",
                  "thumbnailUrl": f"https://digitallineup.com/media/{k}.poster.jpg", "contentUrl": f"https://digitallineup.com/media/{k}.mp4",
                  "uploadDate": "2026-12-01"} for k, t in vids]}
