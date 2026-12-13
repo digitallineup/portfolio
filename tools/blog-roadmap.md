@@ -28,6 +28,10 @@ Status: [ ] todo, [x] published (add the date and slug)
 /multan/, /marketing-for-restaurants/, /marketing-for-solar-companies/, /marketing-for-schools/, /marketing-for-manufacturers/, /outsource-social-media-management/, /ali-hannan-siddique/. Link new posts to the matching one. Service pages moved: /services/<x>/ is now /social-media-marketing-agency/, /meta-ads-agency/, /video-production-company/, /branding-agency/, /food-photography/, /product-photography/, /influencer-marketing-agency/, /website-design-agency/, hub /digital-marketing-services/.
 
 ## Published
+- [x] 2026-12-15 best-meta-ads-agency-in-pakistan (written by Ali's session on 14 Dec, publishes with the 09:05 PKT build)
+- [x] 2026-12-15 crustys-fast-food-marketing-case-study (same)
+- [x] 2026-12-15 spice-and-grill-restaurant-marketing-case-study (same)
+- [x] 2026-12-15 shangrilla-chinese-social-media-management-case-study (same)
 
 - [x] 2026-12-11 fintech-branding-in-pakistan (Ali asked for a Monexa post on 9 Dec; Monexa case study added the same day; primary keyword: fintech branding in Pakistan; related: SaaS branding, brand identity for fintech, fintech logo design, branding for software companies, SaaS brand identity; data: work/monexa.html, branding-identity service page. Friday refresh: linkedin-marketing-in-pakistan tightened, Rainbow 21 posts + 10-slide carousel split, new quick answer and "one shoot, many posts" section with Boota Brothers data (4 mills, 32 sec website film), B2B software paragraph, links to corporate video, fintech branding and brand identity vs image posts, /video-production-company/, /product-photography/, /website-design-agency/, /branding-agency/, /work/boota-brothers.html)
 - [x] 2026-12-09 food-photography-for-restaurants-in-pakistan (Ali asked for 3 posts today in chat; primary keyword: food photography for restaurants in Pakistan; related: restaurant food photography, menu photography, Shangrilla Gardens & BBQ photos, food photography Multan; data: food-photography service page, Shangrilla Gardens and Bakers case studies, Shangrilla Meta ads data)
