@@ -121,7 +121,7 @@ css = '''<style id="sc-css">
 .rl .cell{margin:0;aspect-ratio:4/5;scroll-snap-align:start}
 .films.f5{grid-template-columns:repeat(5,minmax(0,1fr))}
 @media(max-width:980px){.rl{grid-auto-columns:42%}.films.f5{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:38%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.films.f5::-webkit-scrollbar{display:none}.films.f5 .film{scroll-snap-align:start}}
-@media(max-width:600px){.rl,.films.f5{margin-inline:calc(-1*clamp(20px,3vw,40px));padding-inline:clamp(20px,3vw,40px);scroll-padding-inline:clamp(20px,3vw,40px)}.rl{grid-auto-columns:76%;gap:10px}.films.f5{grid-auto-columns:62%;gap:10px}.ra button{width:38px;height:38px}}
+@media(max-width:600px){.seth small{display:block;margin:4px 0 0}.rl,.films.f5{margin-inline:calc(-1*clamp(20px,3vw,40px));padding-inline:clamp(20px,3vw,40px);scroll-padding-inline:clamp(20px,3vw,40px)}.rl{grid-auto-columns:76%;gap:10px}.films.f5{grid-auto-columns:62%;gap:10px}.ra button{width:38px;height:38px}}
 </style>'''
 
 rail_js = '''<script>(function(){[].forEach.call(document.querySelectorAll('[data-rail]'),function(r){var s=r.parentNode,p=s.querySelector('[data-rp]'),n=s.querySelector('[data-rn]');if(!p)return;
