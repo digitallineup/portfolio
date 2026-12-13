@@ -45,6 +45,8 @@ def read_post(path):
     meta['tags'] = [t.strip() for t in meta.get('tags', '').split(',') if t.strip()]
     if meta.get('draft', '').lower() in ('yes', 'true'):
         return None
+    if meta.get('date', '') > datetime.date.today().isoformat() and not os.environ.get('DL_PREVIEW'):
+        return None  # scheduled: publishes on the first build on or after its date
     words = len(re.findall(r'\w+', m.group(2)))
     meta['minutes'] = max(1, round(words / 220))
     return meta
@@ -172,6 +174,7 @@ h1,h2,h3{letter-spacing:-.03em;line-height:1.12;font-weight:600}
 .step b{display:block;font-size:17px;line-height:1.2;letter-spacing:-.01em;color:var(--ink)}
 .step span{display:block;font-size:13px;color:var(--muted);line-height:1.45;margin-top:6px}
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0}.shots img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px;background:var(--sand)}@media (max-width:560px){.shots{gap:6px}.shots img{border-radius:10px}}
 .tile{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
 .tile.g{background:var(--lime);border-color:var(--lime)}
 .tile small{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--ink-2)}
@@ -308,7 +311,7 @@ def build_pages(md):
         url = SITE + path
         toc = ''.join(f'<a href="#{t["id"]}">{esc(html.unescape(t["name"]))}</a>' for t in md.toc_tokens)
         side_card = """<div class="scard"><span class="rb">Google <i>&#9733;&#9733;&#9733;&#9733;&#9733;</i> 5.0</span><p class="sh">Tell us what you are building.</p><p>Video, branding, Meta ads and social, made in-house in Multan.</p>
-<form id="sf" novalidate><input name="name" placeholder="Your name" autocomplete="name" required><input name="email" type="email" placeholder="Work email" autocomplete="email" required><input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="btn" type="submit">Start your project</button></form>
+<form id="sf" novalidate toolname="startProjectFromBlog" tooldescription="Ask Digital Lineup to start a marketing project. Leave a name and work email and the team replies within one working day."><input name="name" placeholder="Your name" autocomplete="name" required><input name="email" type="email" placeholder="Work email" autocomplete="email" required><input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="btn" type="submit">Start your project</button></form>
 <div class="ok" role="status">Thanks. Our team will get back to you shortly.</div><p class="note">16 five-star reviews on Google</p></div>"""
         noside = meta.get('noside') == 'yes'
         side = '' if noside else f'<aside class="side"><div class="stick"><nav class="toc" aria-label="On this page"><b>On this page</b>{toc}</nav>{side_card}</div></aside>'

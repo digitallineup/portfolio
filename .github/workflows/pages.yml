@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '5 4 * * *'   # 09:05 PKT daily: publishes blog posts whose date has arrived
 permissions:
   contents: read
   pages: write
