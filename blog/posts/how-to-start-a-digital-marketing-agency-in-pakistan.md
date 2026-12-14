@@ -1,7 +1,7 @@
 ---
 title: How to Start a Digital Marketing Agency in Pakistan: My Story, as Featured on Pakistani Hero
 seo_title: How to Start a Digital Marketing Agency in Pakistan
-description: How to start a digital marketing agency in Pakistan, from Ali Hannan Siddique's story as featured on Pakistani Hero: a borrowed camera, referrals and a Multan studio.
+description: How to start a digital marketing agency in Pakistan, from Ali Hannan Siddique's story on Pakistani Hero: a borrowed camera, referrals and a Multan studio.
 date: 2026-12-09
 cover: /blog/covers/how-to-start-a-digital-marketing-agency-in-pakistan.jpg
 cover_alt: Ali Hannan Siddique, founder of Digital Lineup, the digital marketing agency in Multan featured on Pakistani Hero

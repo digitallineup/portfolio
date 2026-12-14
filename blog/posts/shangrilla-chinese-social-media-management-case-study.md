@@ -1,7 +1,7 @@
 ---
 title: Social Media Management for Restaurants in Pakistan: Two Months of Shangrilla Chinese, Post by Post
-seo_title: Social Media Management for Restaurants: Shangrilla Chinese Case Study
-description: What monthly social media management for a restaurant in Pakistan looks like in practice: the November menu launch and December winter campaign we made for Shangrilla Chinese, Multan.
+seo_title: Social Media Management for Restaurants: Case Study
+description: Monthly social media management for a restaurant in Pakistan: two campaigns we made for Shangrilla Chinese, Multan.
 date: 2026-12-15
 cover: /blog/covers/shangrilla-chinese-social-media.jpg
 cover_alt: Shangrilla Chinese posts by Digital Lineup: fish with garlic sauce, the Winter Favourites carousel and the glass-lens menu carousel

@@ -31,6 +31,7 @@ jobs:
           python tools/build_blog.py
           python tools/build_services.py
           python tools/sitemap_lastmod.py
+          python tools/page_dates.py
           python tools/apply_header.py
           python tools/apply_footer.py
           python tools/optimize_images.py

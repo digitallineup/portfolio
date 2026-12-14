@@ -5,9 +5,8 @@ import json, re, html, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 shell = (ROOT / 'work/shangrilla-gardens.html').read_text()
 URL = 'https://digitallineup.com/work/spice-and-grill.html'
-TITLE = 'Spice &amp; Grill: Restaurant Branding, Food Photography &amp; Social Media | Digital Lineup'
-DESC = ('Brand identity, menu design, food photography, reels and social media campaigns for Spice &amp; Grill, '
-        'a desi restaurant in DHA Multan. Breakfast launch, family platters and scroll-stopping menu posts by Digital Lineup.')
+TITLE = 'Spice &amp; Grill: Restaurant Branding Case Study | Digital Lineup'
+DESC = 'Brand identity, menu design, food photography, reels and the Nashta E Khaas breakfast launch for Spice &amp; Grill, a desi restaurant in DHA Multan.'
 ARROW = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" '
          'stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>')
 PLAY = '<svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>'

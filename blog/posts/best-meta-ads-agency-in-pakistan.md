@@ -1,7 +1,7 @@
 ---
 title: Best Meta Ads Agency in Pakistan: How to Judge One, With Our Own Numbers on the Table
-seo_title: Best Meta Ads Agency in Pakistan and Multan: Real Results, Real Costs
-description: Looking for the best Meta ads agency in Pakistan or Multan? Here is how to judge one, and the real CTR, cost per lead and conversion numbers from our own accounts.
+seo_title: Best Meta Ads Agency in Pakistan: Real Results
+description: How to judge the best Meta ads agency in Pakistan or Multan, with real CTR, cost per lead and conversion numbers.
 date: 2026-12-15
 cover: /blog/covers/best-meta-ads-agency-pakistan.jpg
 cover_alt: Meta ad creatives by Digital Lineup for Shalimar Group, Crusty's and Apex Solar

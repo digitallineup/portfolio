@@ -5,9 +5,8 @@ import json, re, html, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 shell = (ROOT / 'work/shangrilla-gardens.html').read_text()
 URL = 'https://digitallineup.com/work/shangrilla-chinese.html'
-TITLE = 'Shangrilla Chinese: Restaurant Food Photography &amp; Social Media | Digital Lineup'
-DESC = ('Food photography, menu posters, reels and monthly social media management for Shangrilla Chinese '
-        'restaurant in Multan. December winter campaign and November menu launch by Digital Lineup.')
+TITLE = 'Shangrilla Chinese: Food Photography &amp; Social Media'
+DESC = 'Food photography, menu posters, reels and monthly social media for Shangrilla Chinese, Multan: the December winter campaign and the November menu launch.'
 
 ARROW = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" '
          'stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>')

@@ -1,7 +1,7 @@
 ---
 title: Restaurant Marketing in Multan: How We Built Spice & Grill From the Logo to the Breakfast Launch
 seo_title: Restaurant Marketing Case Study: Spice & Grill, DHA Multan
-description: A restaurant marketing case study from DHA Multan: brand identity, menu design, food photography, reels and the Nashta E Khaas breakfast launch for Spice & Grill.
+description: Restaurant marketing case study from DHA Multan: branding, menu, food photography, reels and a breakfast launch.
 date: 2026-12-15
 cover: /blog/covers/spice-and-grill-restaurant-marketing.jpg
 cover_alt: Spice & Grill posts by Digital Lineup: Nashta E Khaas breakfast launch, chicken qorma and the family platter

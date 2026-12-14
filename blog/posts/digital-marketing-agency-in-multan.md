@@ -1,7 +1,7 @@
 ---
 title: Digital Marketing Agency in Multan: What a Full In-House Team Looks Like
-seo_title: Digital Marketing Agency in Multan: In-House Team, Services, Results
-description: Looking for a digital marketing agency in Multan? What our in-house team of five does, what it costs to start, and the results behind it, from a studio on Masoom Shah Road.
+seo_title: Digital Marketing Agency in Multan: Team and Results
+description: What our in-house digital marketing team in Multan does, what it costs to start and the results behind it.
 date: 2026-11-09
 cover: /img/dl-logo-04.jpg
 cover_alt: The Digital Lineup logo mark in brand green, the digital marketing agency in Multan behind this post

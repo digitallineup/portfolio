@@ -1,7 +1,7 @@
 ---
 title: Fast Food Marketing in Pakistan: How Crusty's Got 763 Order Chats From Deals We Built Ourselves
 seo_title: Fast Food Marketing in Pakistan: Crusty's Meta Ads Case Study
-description: A fast food marketing case study from Multan: how we built Crusty's deals and prices, shot the food, ran Meta ads and brought 763 order chats at Rs 26 each.
+description: Fast food marketing case study from Multan: deals, pricing, food photography and Meta ads that brought 763 order chats.
 date: 2026-12-15
 cover: /blog/covers/crustys-fast-food-marketing.jpg
 cover_alt: Crusty's deal posters by Digital Lineup: all you can eat pizza, Crunch Squad deal and the fish box

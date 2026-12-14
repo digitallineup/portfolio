@@ -9,9 +9,8 @@ SITE = 'https://digitallineup.com'
 URL = SITE + '/work/monexa.html'
 shell = (ROOT / 'work/capxa.html').read_text(encoding='utf-8')
 
-TITLE = 'Monexa Brand Identity: Fintech SaaS Branding Case Study | Digital Lineup'
-DESC = ('Brand identity design for Monexa, a loan management ERP: logo, cobalt colour system, '
-        'Helvetica type, app icons, logo reel and launch campaign. A full fintech branding case study.')
+TITLE = 'Monexa Brand Identity: Fintech Branding Case Study'
+DESC = 'Brand identity for Monexa, a loan management ERP: logo, cobalt colour system, social launch posts and a 15-board brand guide by Digital Lineup.'
 LEAD = ('A lending ERP that has to win against paper registers and offline software. We built a brand identity '
         'that makes money feel exact: a two-ledger mark, a six-colour cobalt system, a Helvetica type scale, '
         'app icons, a logo reel and a launch campaign ready for Instagram, billboards and product screens.')
