@@ -5,6 +5,9 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '5 4 * * *'   # 09:05 PKT daily: publishes blog posts whose date has arrived
+    - cron: '5 9 * * *'   # 09:05 UK, 10:05 central Europe
+    - cron: '5 14 * * *'  # 09:05 US Eastern and Toronto
+    - cron: '5 22 * * *'  # 09:05 Sydney (next day)
 permissions:
   contents: read
   pages: write

@@ -1,0 +1,301 @@
+{
+ "PK": {
+  "profit": "Rs 212,202",
+  "margin": "25.3%",
+  "per": "Rs 1,010",
+  "roas": "9.33x",
+  "beroas": "2.78x",
+  "cpa": "Rs 300",
+  "becpa": "Rs 1,007",
+  "beret": "52.9%",
+  "leak": "Rs 86,400",
+  "truth": "Ads Manager counts every order placed, so it will show about 13.33x. After returns your real ROAS is 9.33x. You need Ads Manager to show at least 3.97x to break even.",
+  "list": [
+   "Sales from delivered orders = Rs 839,790",
+   "Product cost = -Rs 168,000",
+   "Delivery (every order shipped) = -Rs 120,000",
+   "Return shipping = -Rs 13,500",
+   "Packaging = -Rs 30,000",
+   "Card fees (gateway) = -Rs 2,999",
+   "COD fees = -Rs 7,558",
+   "Shopify 2% transaction fee = -Rs 17,516",
+   "Sales tax withheld = -Rs 16,796",
+   "Income tax withheld = -Rs 15,956",
+   "Shopify plan = -Rs 5,263",
+   "Ad spend = -Rs 90,000",
+   "Apps and fixed costs = -Rs 140,000",
+   "Net profit = Rs 212,202"
+  ],
+  "plans": [
+   "Basic Rs 22,779 Shopify takes per month",
+   "Grow cheapest for you Rs 22,331 Shopify takes per month",
+   "Advanced Rs 88,078 Shopify takes per month"
+  ],
+  "sens": [
+   "20% Rs 304,754",
+   "25% Rs 258,478",
+   "30% you Rs 212,202",
+   "35% Rs 165,926",
+   "40% Rs 119,650",
+   "50% Rs 27,098"
+  ]
+ },
+ "US": {
+  "profit": "$4,183",
+  "margin": "25.3%",
+  "per": "$15.16",
+  "roas": "4.60x",
+  "beroas": "2.13x",
+  "cpa": "$12.00",
+  "becpa": "$25.94",
+  "beret": "36.5%",
+  "leak": "$697",
+  "truth": "Ads Manager counts every order placed, so it will show about 5.00x. After returns your real ROAS is 4.60x. You need Ads Manager to show at least 2.31x to break even.",
+  "list": [
+   "Sales from delivered orders = $16,560",
+   "Product cost = -$4,968",
+   "Delivery (every order shipped) = -$2,100",
+   "Return shipping = -$168.00",
+   "Packaging = -$300.00",
+   "Card fees (Shopify Payments) = -$612.00",
+   "Shopify plan = -$29.00",
+   "Ad spend = -$3,600",
+   "Apps and fixed costs = -$600.00",
+   "Net profit = $4,183"
+  ],
+  "plans": [
+   "Basic cheapest for you $641 Shopify takes per month",
+   "Grow $655 Shopify takes per month",
+   "Advanced $839 Shopify takes per month"
+  ],
+  "sens": [
+   "3% $4,918",
+   "8% you $4,183",
+   "13% $3,448",
+   "18% $2,713",
+   "28% $1,243"
+  ]
+ },
+ "GB": {
+  "profit": "£3,732",
+  "margin": "30.0%",
+  "per": "£13.52",
+  "roas": "4.60x",
+  "beroas": "1.93x",
+  "cpa": "£9.00",
+  "becpa": "£21.44",
+  "beret": "42.6%",
+  "leak": "£455",
+  "truth": "Ads Manager counts every order placed, so it will show about 5.00x. After returns your real ROAS is 4.60x. You need Ads Manager to show at least 2.10x to break even.",
+  "list": [
+   "Sales from delivered orders = £12,420",
+   "Product cost = -£3,588",
+   "Delivery (every order shipped) = -£1,200",
+   "Return shipping = -£96.00",
+   "Packaging = -£240.00",
+   "Card fees (Shopify Payments) = -£345.00",
+   "Shopify plan = -£19.00",
+   "Ad spend = -£2,700",
+   "Apps and fixed costs = -£500.00",
+   "Net profit = £3,732"
+  ],
+  "plans": [
+   "Basic £364 Shopify takes per month",
+   "Grow cheapest for you £354 Shopify takes per month",
+   "Advanced £537 Shopify takes per month"
+  ],
+  "sens": [
+   "3% £4,272",
+   "8% you £3,732",
+   "13% £3,192",
+   "18% £2,652",
+   "28% £1,572"
+  ]
+ },
+ "AE": {
+  "profit": "AED 16,122",
+  "margin": "27.8%",
+  "per": "AED 61",
+  "roas": "4.30x",
+  "beroas": "1.96x",
+  "cpa": "AED 45",
+  "becpa": "AED 99",
+  "beret": "44.6%",
+  "leak": "AED 2,922",
+  "truth": "Ads Manager counts every order placed, so it will show about 4.89x. After returns your real ROAS is 4.30x. You need Ads Manager to show at least 2.23x to break even.",
+  "list": [
+   "Sales from delivered orders = AED 58,080",
+   "Product cost = -AED 17,160",
+   "Delivery (every order shipped) = -AED 5,400",
+   "Return shipping = -AED 360",
+   "Packaging = -AED 900",
+   "Card fees (Shopify Payments) = -AED 1,550",
+   "Shopify plan = -AED 88",
+   "Ad spend = -AED 13,500",
+   "Apps and fixed costs = -AED 3,000",
+   "Net profit = AED 16,122"
+  ],
+  "plans": [
+   "Basic cheapest for you AED 1,638 Shopify takes per month",
+   "Grow AED 1,757 Shopify takes per month",
+   "Advanced AED 2,555 Shopify takes per month"
+  ],
+  "sens": [
+   "2% AED 21,072",
+   "7% AED 18,597",
+   "12% you AED 16,122",
+   "17% AED 13,647",
+   "22% AED 11,172",
+   "32% AED 6,222"
+  ]
+ },
+ "IN": {
+  "profit": "₹31,651",
+  "margin": "11.1%",
+  "per": "₹141",
+  "roas": "4.50x",
+  "beroas": "3.16x",
+  "cpa": "₹250",
+  "becpa": "₹356",
+  "beret": "36.5%",
+  "leak": "₹32,077",
+  "truth": "Ads Manager counts every order placed, so it will show about 6.00x. After returns your real ROAS is 4.50x. You need Ads Manager to show at least 4.22x to break even.",
+  "list": [
+   "Sales from delivered orders = ₹337,275",
+   "GST inside your prices = -₹51,449",
+   "Product cost = -₹90,000",
+   "Delivery (every order shipped) = -₹24,000",
+   "Return shipping = -₹4,500",
+   "Packaging = -₹6,000",
+   "Card fees (gateway) = -₹5,306",
+   "Shopify 2% transaction fee = -₹7,870",
+   "Shopify plan = -₹1,499",
+   "Ad spend = -₹75,000",
+   "Apps and fixed costs = -₹40,000",
+   "Net profit = ₹31,651"
+  ],
+  "plans": [
+   "Basic cheapest for you ₹9,369 Shopify takes per month",
+   "Grow ₹9,534 Shopify takes per month",
+   "Advanced ₹25,041 Shopify takes per month"
+  ],
+  "sens": [
+   "15% ₹59,112",
+   "20% ₹45,381",
+   "25% you ₹31,651",
+   "30% ₹17,921",
+   "35% ₹4,191",
+   "45% -₹23,270"
+  ]
+ },
+ "CA": {
+  "profit": "C$3,361",
+  "margin": "17.4%",
+  "per": "C$12.18",
+  "roas": "4.29x",
+  "beroas": "2.46x",
+  "cpa": "C$15.00",
+  "becpa": "C$26.20",
+  "beret": "26.4%",
+  "leak": "C$1,019",
+  "truth": "Ads Manager counts every order placed, so it will show about 4.67x. After returns your real ROAS is 4.29x. You need Ads Manager to show at least 2.67x to break even.",
+  "list": [
+   "Sales from delivered orders = C$19,320",
+   "Product cost = -C$5,796",
+   "Delivery (every order shipped) = -C$3,600",
+   "Return shipping = -C$288.00",
+   "Packaging = -C$360.00",
+   "Card fees (Shopify Payments) = -C$678.00",
+   "Shopify plan = -C$37.00",
+   "Ad spend = -C$4,500",
+   "Apps and fixed costs = -C$700.00",
+   "Net profit = C$3,361"
+  ],
+  "plans": [
+   "Basic cheapest for you C$715 Shopify takes per month",
+   "Grow C$735 Shopify takes per month",
+   "Advanced C$983 Shopify takes per month"
+  ],
+  "sens": [
+   "3% C$4,276",
+   "8% you C$3,361",
+   "13% C$2,446",
+   "18% C$1,531",
+   "28% -C$299"
+  ]
+ },
+ "AU": {
+  "profit": "A$5,326",
+  "margin": "24.1%",
+  "per": "A$19.30",
+  "roas": "4.33x",
+  "beroas": "2.12x",
+  "cpa": "A$17.00",
+  "becpa": "A$34.75",
+  "beret": "34.9%",
+  "leak": "A$964",
+  "truth": "Ads Manager counts every order placed, so it will show about 4.71x. After returns your real ROAS is 4.33x. You need Ads Manager to show at least 2.30x to break even.",
+  "list": [
+   "Sales from delivered orders = A$22,080",
+   "Product cost = -A$6,624",
+   "Delivery (every order shipped) = -A$3,000",
+   "Return shipping = -A$240.00",
+   "Packaging = -A$450.00",
+   "Card fees (Shopify Payments) = -A$498.00",
+   "Shopify plan = -A$42.00",
+   "Ad spend = -A$5,100",
+   "Apps and fixed costs = -A$800.00",
+   "Net profit = A$5,326"
+  ],
+  "plans": [
+   "Basic cheapest for you A$540 Shopify takes per month",
+   "Grow A$576 Shopify takes per month",
+   "Advanced A$845 Shopify takes per month"
+  ],
+  "sens": [
+   "3% A$6,316",
+   "8% you A$5,326",
+   "13% A$4,336",
+   "18% A$3,346",
+   "28% A$1,366"
+  ]
+ },
+ "DE": {
+  "profit": "€1,550",
+  "margin": "12.4%",
+  "per": "€5.74",
+  "roas": "4.50x",
+  "beroas": "3.06x",
+  "cpa": "€11.00",
+  "becpa": "€16.17",
+  "beret": "24.3%",
+  "leak": "€761",
+  "truth": "Ads Manager counts every order placed, so it will show about 5.00x. After returns your real ROAS is 4.50x. You need Ads Manager to show at least 3.40x to break even.",
+  "list": [
+   "Sales from delivered orders = €14,850",
+   "VAT (MwSt) inside your prices = -€2,371",
+   "Product cost = -€4,320",
+   "Delivery (every order shipped) = -€1,800",
+   "Return shipping = -€180.00",
+   "Packaging = -€300.00",
+   "Card fees (Shopify Payments) = -€405.00",
+   "Shopify plan = -€24.00",
+   "Ad spend = -€3,300",
+   "Apps and fixed costs = -€600.00",
+   "Net profit = €1,550"
+  ],
+  "plans": [
+   "Basic €429 Shopify takes per month",
+   "Grow cheapest for you €425 Shopify takes per month",
+   "Advanced €612 Shopify takes per month"
+  ],
+  "sens": [
+   "0% €2,637",
+   "5% €2,093",
+   "10% you €1,550",
+   "15% €1,007",
+   "20% €463",
+   "30% -€623"
+  ]
+ }
+}

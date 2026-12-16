@@ -31,6 +31,15 @@ Status: [ ] todo, [x] published (add the date and slug)
 /multan/, /marketing-for-restaurants/, /marketing-for-solar-companies/, /marketing-for-schools/, /marketing-for-manufacturers/, /outsource-social-media-management/, /ali-hannan-siddique/. Link new posts to the matching one. Service pages moved: /services/<x>/ is now /social-media-marketing-agency/, /meta-ads-agency/, /video-production-company/, /branding-agency/, /food-photography/, /product-photography/, /influencer-marketing-agency/, /website-design-agency/, hub /digital-marketing-services/.
 
 ## Published
+- [x] 2026-12-18 shopify-fees-in-pakistan (Shopify calculator country series, scheduled 16 Dec; goes live at its `publish:` UTC time)
+- [x] 2026-12-20 shopify-fees-in-the-united-states
+- [x] 2026-12-22 shopify-fees-in-the-uk
+- [x] 2026-12-24 shopify-fees-in-uae
+- [x] 2026-12-26 shopify-fees-in-india
+- [x] 2026-12-27 shopify-fees-in-canada
+- [x] 2026-12-28 shopify-fees-in-australia
+- [x] 2026-12-29 shopify-fees-in-europe
+- [x] 2026-12-30 break-even-roas-calculator
 - [x] 2026-12-17 digital-marketing-agency-in-pakistan (SERP: Bramerz; scheduled 16 Dec, auto-publishes with the 09:05 PKT build)
 - [x] 2026-12-19 best-marketing-agencies-in-pakistan (SERP: Sortlist, Clutch)
 - [x] 2026-12-21 digital-marketing-agency-for-lahore-brands (SERP: HexaClicks)

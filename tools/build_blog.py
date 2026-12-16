@@ -45,8 +45,13 @@ def read_post(path):
     meta['tags'] = [t.strip() for t in meta.get('tags', '').split(',') if t.strip()]
     if meta.get('draft', '').lower() in ('yes', 'true'):
         return None
-    if meta.get('date', '') > datetime.date.today().isoformat() and not os.environ.get('DL_PREVIEW'):
-        return None  # scheduled: publishes on the first build on or after its date
+    if not os.environ.get('DL_PREVIEW'):
+        pub = meta.get('publish', '')
+        if pub:  # exact UTC moment, e.g. 2026-12-27T22:00Z, so a post can go live in its own country's morning
+            if datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) < datetime.datetime.strptime(pub.rstrip('Z'), '%Y-%m-%dT%H:%M'):
+                return None
+        elif meta.get('date', '') > datetime.date.today().isoformat():
+            return None  # scheduled: publishes on the first build on or after its date
     words = len(re.findall(r'\w+', m.group(2)))
     meta['minutes'] = max(1, round(words / 220))
     return meta
