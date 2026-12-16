@@ -10,7 +10,10 @@ Status: [ ] todo, [x] published (add the date and slug)
 
 ## Queue (pick the first [ ] whose data is available)
 
-- (queue empty: add new topics with real data)
+- Solar marketing in Pakistan: Apex Solar 2-year playbook (creator films, expo city campaigns, dealer content) — real data in llms-intro
+- Real estate lead generation in Multan: OTP-verified forms and FAQ (Shalimar, once Ali confirms 260 vs 250 leads)
+- Social media marketing agency in Islamabad (honest outside-the-city angle, Apex Islamabad expo creatives apex-25/26)
+- Food photography pricing in Pakistan (only if Ali shares a real per-shoot price)
 
 ## Proposed by the Friday 20 Nov run (move to Queue to approve; not published until Ali OKs)
 
@@ -28,6 +31,11 @@ Status: [ ] todo, [x] published (add the date and slug)
 /multan/, /marketing-for-restaurants/, /marketing-for-solar-companies/, /marketing-for-schools/, /marketing-for-manufacturers/, /outsource-social-media-management/, /ali-hannan-siddique/. Link new posts to the matching one. Service pages moved: /services/<x>/ is now /social-media-marketing-agency/, /meta-ads-agency/, /video-production-company/, /branding-agency/, /food-photography/, /product-photography/, /influencer-marketing-agency/, /website-design-agency/, hub /digital-marketing-services/.
 
 ## Published
+- [x] 2026-12-17 digital-marketing-agency-in-pakistan (SERP: Bramerz; scheduled 16 Dec, auto-publishes with the 09:05 PKT build)
+- [x] 2026-12-19 best-marketing-agencies-in-pakistan (SERP: Sortlist, Clutch)
+- [x] 2026-12-21 digital-marketing-agency-for-lahore-brands (SERP: HexaClicks)
+- [x] 2026-12-23 affordable-digital-marketing-agency-in-pakistan (SERP: Tanzilite)
+- [x] 2026-12-25 digital-marketing-agency-for-karachi-brands (SERP: Aspire Digital)
 - [x] 2026-12-15 best-meta-ads-agency-in-pakistan (written by Ali's session on 14 Dec, publishes with the 09:05 PKT build)
 - [x] 2026-12-15 crustys-fast-food-marketing-case-study (same)
 - [x] 2026-12-15 spice-and-grill-restaurant-marketing-case-study (same)
