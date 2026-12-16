@@ -1,0 +1,431 @@
+<!--{
+"title": "Shopify Profit Calculator",
+"seo_title": "Shopify Profit Calculator: Margin, ROAS & COD (Free)",
+"description": "Free Shopify profit calculator for Pakistan, US, UK and 10 more markets. Real margin after returns, COD, Shopify fees, tax and ads, plus break-even ROAS.",
+"path": "/free-tools/shopify-profit-calculator/",
+"page": "tool",
+"tool": {"name": "Shopify Profit Calculator", "kicker": "Ecommerce", "summary": "Pick your country and see what your Shopify store really keeps after returns, COD, Shopify fees, tax and ads. Break-even ROAS and cost per order included.", "n": "02", "features": ["14 markets including Pakistan, US, UK, Canada, Australia, UAE, India and the EU", "Shopify Basic, Grow and Advanced plan rates per country", "Cash on delivery and return rate modelling", "Shopify Payments and third-party gateway fees", "VAT, GST and withholding tax", "Break-even ROAS and break-even cost per order", "Ads Manager ROAS vs real ROAS after returns", "Break-even return rate and selling price", "Cheapest Shopify plan for your volume", "Shareable link, no sign up"]},
+"nav": "tools",
+"service": "Website Design",
+"og_image": "/free-tools/assets/shopify-calc-og.png",
+"faqs": [
+ ["What is a Shopify profit calculator?", "It is a tool that takes your selling price and every cost of an order (product, delivery, returns, packaging, payment fees, Shopify fees, tax, ads and fixed costs) and shows what is left. This one also adjusts the numbers to the country you sell in, because Shopify fees, payment methods and tax are different in each market."],
+ ["How do I calculate profit margin on Shopify?", "Net profit margin is net profit divided by net sales. Net sales are your delivered orders times the order value, minus any VAT or GST inside the price. Net profit is net sales minus product cost, delivery, return shipping, packaging, card or COD fees, Shopify fees, the Shopify plan, ad spend and fixed costs. The calculator does this for you and shows each line."],
+ ["What is break-even ROAS and how is it calculated?", "Break-even ROAS is the return on ad spend at which you make zero profit. It is your sales divided by the most you could spend on ads before losing money. If your break-even ROAS is 2.5x, every campaign below 2.5x loses money and every campaign above it earns money. The calculator shows it two ways: on delivered sales, and as the number Ads Manager needs to show, because Ads Manager counts orders that are later returned."],
+ ["How much does Shopify take per sale?", "It depends on your country and plan. In the United States, Shopify Payments charges 2.9% + 30 cents per online card order on Basic, 2.7% on Grow and 2.5% on Advanced. In the United Kingdom it is 2% + 25p on Basic. Where Shopify Payments is not available, such as Pakistan and India, Shopify adds its own fee of 2% on Basic, 1% on Grow and 0.6% on Advanced on top of what your gateway charges."],
+ ["Does Shopify charge a fee on cash on delivery orders?", "Shopify's pricing terms say third-party transaction fees also apply to manual payment methods such as cash on delivery when the store is not using Shopify Payments. That is the case for stores in Pakistan and India, so the calculator includes it by default. Check your own Shopify bill, and switch the setting off if your store is not charged."],
+ ["Why is my real profit lower than Ads Manager shows?", "Ads Manager counts every order placed. With cash on delivery, a share of those orders is refused at the door, so they never become sales, but you still paid for the ad, the delivery and the packaging. A store with 30% returns that sees 13x ROAS in Ads Manager is really getting about 9x on delivered sales."],
+ ["Which countries does the calculator cover?", "Pakistan, the United States, the United Kingdom, Canada, Australia, the UAE, India, Germany, France, the Netherlands, Ireland, Italy and Spain have their own plan prices, card rates and tax settings. For any other country, choose Other and enter your own rates. Every prefilled number can be edited."],
+ ["Do you store the numbers I enter?", "No. The calculator runs in your browser. Your numbers are saved only on your own device so they are still there when you come back, and nothing is sent to Digital Lineup unless you choose to message us."]
+]
+}-->
+<style>
+.sc-hero{padding-bottom:0!important;padding-top:clamp(24px,3.5vw,48px)!important}
+.sc-hero .top{gap:18px!important}
+.sc-hero h1{font-size:clamp(36px,4.4vw,60px)!important}
+.sc-hero .lead{max-width:62ch}
+.sc-chips{display:flex;flex-wrap:wrap;gap:8px}
+.sc-chips span{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;background:#fff;border:1px solid var(--line);font-size:14px}
+.sc-chips span:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--lime)}
+#sc{margin-top:clamp(26px,3.6vw,40px)}
+#sc [hidden]{display:none!important}
+.sc-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(18px,2.2vw,26px);margin-bottom:14px}
+.sc-card h2{font-size:18px;font-weight:600;letter-spacing:-.01em;margin-bottom:6px;display:flex;align-items:center;gap:10px}
+.sc-card h2 i{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:9px;background:var(--ink);color:var(--lime);font-style:normal;font-size:13px;flex:0 0 28px}
+.sc-card>p.sub{font-size:14px;color:var(--muted);line-height:1.5;margin-bottom:14px}
+.sc-step1{background:var(--ink);color:#fff;border:0;border-radius:28px;padding:clamp(22px,3vw,38px)}
+.sc-step1 h2{font-size:clamp(22px,2.2vw,30px);font-weight:500;letter-spacing:-.02em;margin-bottom:8px;display:flex;align-items:center;gap:12px}
+.sc-step1 h2 i{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:10px;background:var(--lime);color:var(--ink);font-style:normal;font-size:14px;font-weight:600;flex:0 0 30px;letter-spacing:0}
+.sc-step1>p{color:#cfdad4;font-size:15px;line-height:1.5;max-width:60ch}
+#sc-countries{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:20px}
+.sc-c{display:flex;align-items:center;gap:10px;font:inherit;font-size:15px;color:#fff;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:12px 14px;cursor:pointer;text-align:left;transition:background .2s,border-color .2s,transform .2s}
+.sc-c:hover{background:rgba(255,255,255,.12);transform:translateY(-1px)}
+.sc-c .fl{font-size:20px;line-height:1}
+.sc-c[aria-pressed=true]{background:var(--lime);border-color:var(--lime);color:var(--ink);font-weight:600}
+.sc-note{display:none;margin-top:18px;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);font-size:14px;line-height:1.55;color:#dfe8e3}
+.sc-note b{color:var(--lime);font-weight:600}
+#sc[data-on] .sc-note{display:block}
+#sc-work{display:none;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);gap:clamp(16px,2.2vw,28px);align-items:start;margin-top:16px;scroll-margin-top:84px}
+#sc[data-on] #sc-work{display:grid}
+.sc-g{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sc-g .full{grid-column:1/-1}
+.sc-f{display:flex;flex-direction:column;gap:6px;font-size:13.5px;color:var(--ink2);min-width:0}
+.sc-f>span{font-weight:500}
+.sc-f small{font-size:12.5px;color:var(--muted);line-height:1.4}
+.sc-in{display:flex;align-items:center;background:#fbfaf8;border:1px solid var(--line);border-radius:12px;transition:border-color .2s,background .2s;overflow:hidden}
+.sc-in:focus-within{border-color:var(--ink);background:#fff}
+.sc-in b{padding:0 0 0 12px;font-weight:500;color:var(--muted);font-size:14px;white-space:nowrap}
+.sc-in em{padding:0 12px 0 0;font-style:normal;color:var(--muted);font-size:14px;white-space:nowrap}
+.sc-in input{font:inherit;font-size:16px;color:var(--ink);background:transparent;border:0;padding:11px 10px;width:100%;min-width:0;-moz-appearance:textfield;appearance:textfield}
+.sc-in input::-webkit-outer-spin-button,.sc-in input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.sc-in input:focus{outline:0}
+.sc-f input[type=range]{width:100%;accent-color:#03180e;margin:2px 0 0}
+.sc-seg{display:flex;flex-wrap:wrap;gap:6px}
+.sc-seg button{font:inherit;font-size:14px;color:var(--ink);background:#fbfaf8;border:1px solid var(--line);border-radius:99px;padding:9px 14px;cursor:pointer;line-height:1.2}
+.sc-seg button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.sc-ck{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--ink2);line-height:1.45}
+.sc-ck input{width:18px;height:18px;flex:0 0 18px;margin-top:1px;accent-color:#03180e}
+.sc-hint{font-size:13px;color:var(--muted);line-height:1.5;margin-top:10px}
+#sc-res{position:sticky;top:84px}
+.sc-out{background:var(--ink);color:#fff;border-radius:28px;padding:clamp(20px,2.4vw,30px)}
+.sc-out .k{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:#9fb3a8}
+#sc-profit{display:block;font-size:clamp(38px,4.2vw,56px);font-weight:500;letter-spacing:-.03em;line-height:1.05;margin-top:6px;color:var(--lime)}
+#sc[data-state=bad] #sc-profit{color:#ff8f7a}
+.sc-out .day{font-size:14px;color:#9fb3a8;margin-top:4px}
+#sc-verdict{font-size:16px;line-height:1.45;margin-top:12px;color:#fff}
+.sc-kpi{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:18px}
+.sc-kpi div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:12px}
+.sc-kpi small{display:block;font-size:12px;color:#9fb3a8;line-height:1.3}
+.sc-kpi b{display:block;font-size:19px;font-weight:500;letter-spacing:-.01em;margin-top:4px}
+.sc-kpi .g b{color:var(--lime)}
+.sc-flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:18px;border:1px solid rgba(255,255,255,.1);border-radius:14px;overflow:hidden}
+.sc-flow div{padding:11px 10px;border-left:1px solid rgba(255,255,255,.1)}
+.sc-flow div:first-child{border-left:0}
+.sc-flow small{display:block;font-size:11.5px;color:#9fb3a8}
+.sc-flow b{font-size:15px;font-weight:500}
+#sc-roastruth{margin-top:14px;font-size:13.5px;line-height:1.55;color:#dfe8e3;padding:12px 14px;border-radius:14px;background:rgba(0,210,76,.1);border:1px solid rgba(0,210,76,.28)}
+#sc-roastruth b{color:#fff}
+#sc-bar{display:flex;height:14px;border-radius:99px;overflow:hidden;margin-top:20px;background:rgba(255,255,255,.08)}
+#sc-bar i{display:block;height:100%;transition:width .35s var(--ease)}
+#sc-leg{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:12.5px;color:#cfdad4}
+#sc-leg span{display:inline-flex;align-items:center;gap:6px}
+#sc-leg i{width:9px;height:9px;border-radius:3px;display:inline-block}
+.sc-out details{margin-top:16px;border-top:1px solid rgba(255,255,255,.12);padding-top:14px}
+.sc-out summary{cursor:pointer;font-size:14.5px;font-weight:500;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.sc-out summary::-webkit-details-marker{display:none}
+.sc-out summary:after{content:"+";font-size:20px;color:var(--lime);line-height:1}
+.sc-out details[open] summary:after{content:"\2212"}
+#sc-list{list-style:none;margin:12px 0 0;padding:0;font-size:14px}
+#sc-list li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.08);color:#cfdad4}
+#sc-list li b{font-weight:500;color:#fff;white-space:nowrap}
+#sc-list li.sale b{color:var(--lime)}
+#sc-list li.tot{border-bottom:0;font-weight:600;color:#fff;padding-top:10px}
+#sc-list li.tot b{color:var(--lime)}
+#sc[data-state=bad] #sc-list li.tot b{color:#ff8f7a}
+.sc-two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sc-box{background:#fff;border:1px solid var(--line);border-radius:22px;padding:18px;margin-top:14px}
+.sc-box h3{font-size:15.5px;font-weight:600;margin-bottom:4px}
+.sc-box p.sub{font-size:13px;color:var(--muted);line-height:1.45;margin-bottom:10px}
+.sc-be{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.sc-be div{background:#fbfaf8;border:1px solid var(--line);border-radius:14px;padding:12px}
+.sc-be small{display:block;font-size:12px;color:var(--muted);line-height:1.3}
+.sc-be b{display:block;font-size:17px;font-weight:600;margin-top:4px;letter-spacing:-.01em}
+.sc-t{width:100%;border-collapse:collapse;font-size:14px}
+.sc-t td{padding:8px 4px;border-bottom:1px solid var(--line)}
+.sc-t td:last-child{text-align:right;font-weight:600}
+.sc-t tr.now td{background:#eefbf2}
+.sc-t em{font-style:normal;font-size:11px;background:var(--ink);color:var(--lime);border-radius:99px;padding:2px 7px;margin-left:4px}
+.sc-t .neg{color:#d93025}
+#sc-plans{display:grid;gap:8px}
+#sc-plans button{font:inherit;text-align:left;display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:baseline;background:#fbfaf8;border:1px solid var(--line);border-radius:14px;padding:11px 13px;cursor:pointer;color:var(--ink)}
+#sc-plans button.on{border-color:var(--ink);background:#fff;box-shadow:inset 0 0 0 1px var(--ink)}
+#sc-plans span{font-size:14.5px;font-weight:600}
+#sc-plans b{font-size:15px;font-weight:600}
+#sc-plans small{grid-column:1/-1;font-size:12px;color:var(--muted)}
+#sc-plans em{font-style:normal;font-size:11px;background:var(--lime);color:var(--ink);border-radius:99px;padding:2px 8px;margin-left:6px;font-weight:600}
+#sc-thr{margin-top:14px;font-size:13.5px;line-height:1.5;padding:12px 14px;border-radius:14px;background:#fff7e0;border:1px solid #f0d98a;color:#4a3b00}
+.sc-next{margin-top:14px;background:#eefbf2;border:1px solid #bfe9cd;border-radius:22px;padding:18px}
+.sc-next .k{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#0b5d33;font-weight:600}
+#sc-insight{font-size:15px;line-height:1.5;margin:8px 0 14px;color:var(--ink)}
+.sc-btns{display:flex;flex-wrap:wrap;gap:8px}
+.sc-b{font:inherit;font-size:14.5px;font-weight:500;display:inline-flex;align-items:center;gap:8px;border-radius:99px;padding:11px 16px;cursor:pointer;border:1px solid var(--ink);background:var(--ink);color:#fff;text-decoration:none;line-height:1.2}
+.sc-b svg{width:16px;height:16px}
+.sc-b.wa{background:var(--lime);border-color:var(--lime);color:var(--ink);font-weight:600}
+.sc-b.gh{background:transparent;color:var(--ink);border-color:var(--line)}
+.sc-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+#sc-mbar{display:none}
+.sc-copy{padding-top:clamp(50px,7vw,96px)}
+.sc-copy h2{font-size:clamp(28px,3vw,42px);font-weight:500;letter-spacing:-.02em;line-height:1.12;max-width:22ch}
+.sc-copy .lead{max-width:64ch;margin-top:14px}
+.sc-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:28px}
+.sc-cols article{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px}
+.sc-cols h3{font-size:17px;font-weight:600;margin-bottom:8px}
+.sc-cols p{font-size:15px;line-height:1.55;color:var(--ink2)}
+.sc-form{background:var(--ink);color:#fff;border-radius:28px;padding:clamp(22px,3vw,38px);margin-top:28px;display:grid;gap:10px}
+.sc-form div{display:grid;grid-template-columns:minmax(0,190px) 1fr;gap:14px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:15px;line-height:1.5}
+.sc-form div:last-child{border-bottom:0}
+.sc-form b{color:var(--lime);font-weight:500}
+.sc-form span{color:#dfe8e3}
+.sc-tw{overflow-x:auto;margin-top:24px;border:1px solid var(--line);border-radius:22px;background:#fff}
+.sc-rates{width:100%;border-collapse:collapse;font-size:14.5px;min-width:760px}
+.sc-rates th,.sc-rates td{padding:13px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.45}
+.sc-rates th{font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;background:#fbfaf8}
+.sc-rates tr:last-child td{border-bottom:0}
+.sc-rates td:first-child{font-weight:600;white-space:nowrap}
+.sc-src{font-size:13px;color:var(--muted);line-height:1.55;margin-top:12px;max-width:80ch}
+.sc-help{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(18px,3vw,40px);align-items:center;background:#fff;border:1px solid var(--line);border-radius:28px;padding:clamp(22px,3vw,40px);margin-top:28px}
+.sc-help h2{max-width:none}
+.sc-help ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.sc-help li a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px;border-radius:16px;background:#fbfaf8;border:1px solid var(--line);font-size:15.5px;font-weight:500}
+.sc-help li a:hover{border-color:var(--ink)}
+.sc-help li small{display:block;font-weight:400;color:var(--muted);font-size:13.5px;margin-top:2px}
+.sc-help li svg{width:18px;height:18px;flex:0 0 18px}
+@media(max-width:980px){
+ #sc[data-on] #sc-work{grid-template-columns:1fr}
+ #sc-res{position:static}
+ .sc-help{grid-template-columns:1fr}
+ #sc[data-on] #sc-mbar{display:flex;position:fixed;left:10px;right:10px;bottom:10px;z-index:40;align-items:center;justify-content:space-between;gap:12px;background:var(--ink);color:#fff;border-radius:18px;padding:11px 12px 11px 16px;box-shadow:0 14px 40px rgba(3,24,14,.35);transition:transform .3s var(--ease),opacity .3s}
+ #sc-mbar[data-hide="1"]{transform:translateY(140%);opacity:0;pointer-events:none}
+ #sc-mbar small{display:block;font-size:11.5px;color:#9fb3a8}
+ #sc-mbar b{font-size:19px;font-weight:500;color:var(--lime)}
+ #sc[data-state=bad] #sc-mbar b{color:#ff8f7a}
+ #sc-mbar a{font-size:14px;font-weight:600;background:var(--lime);color:var(--ink);border-radius:99px;padding:10px 14px}
+}
+@media(max-width:560px){
+ .sc-g{grid-template-columns:1fr 1fr;gap:10px}
+ .sc-g>.sc-f:not(.full)>span:first-child{min-height:2.7em;display:flex;align-items:flex-end}
+ #sc-countries{grid-template-columns:1fr 1fr}
+ .sc-c{padding:11px 10px;font-size:14px;gap:8px}
+ .sc-kpi{grid-template-columns:1fr 1fr}
+ .sc-flow{grid-template-columns:1fr 1fr}
+ .sc-flow div:nth-child(3){border-left:0}
+ .sc-flow div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.1)}
+ .sc-two{grid-template-columns:1fr}
+ .sc-be{grid-template-columns:1fr}
+ .sc-form div{grid-template-columns:1fr;gap:2px}
+}
+</style>
+
+<section class="hero sc-hero">
+ <div class="wrap top">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/free-tools/">Free Tools</a><span>/</span><span>Shopify Profit Calculator</span></nav>
+  <h1 class="h-l">Shopify Profit Calculator</h1>
+  <p class="lead">Most Shopify calculators stop at product cost and a card fee. This one follows the whole order: returns and refused parcels, cash on delivery, Shopify's own fees in your country, tax, ads and fixed costs. Pick where you sell and see what your store really keeps, and the ROAS you need to break even.</p>
+  <div class="sc-chips"><span>14 markets</span><span>COD and returns</span><span>Break-even ROAS</span><span>VAT, GST and withholding tax</span><span>No sign up</span></div>
+ </div>
+</section>
+
+<section style="padding-bottom:clamp(40px,6vw,80px)">
+ <div class="wrap">
+  <div id="sc">
+   <div class="sc-step1">
+    <h2><i>1</i>Where do you sell?</h2>
+    <p>Shopify plan prices, card rates, payment methods and tax are different in every country. Choose yours and the calculator loads the right setup. You can change any number after.</p>
+    <div id="sc-countries" role="group" aria-label="Choose your country"></div>
+    <noscript><p style="margin-top:16px">This calculator needs JavaScript. Turn it on in your browser to use it.</p></noscript>
+    <p class="sc-note"><b id="sc-cname"></b>: <span id="sc-cnote"></span></p>
+   </div>
+
+   <div id="sc-work">
+    <form id="sc-form" onsubmit="return false" autocomplete="off" toolname="calculateShopifyProfit" tooldescription="Calculate the monthly net profit, margin, ROAS and break-even cost per order of a Shopify store for a chosen country, from order volume, price, costs, return rate, payment fees, tax and ad spend.">
+
+     <div class="sc-card">
+      <h2><i>2</i>Orders and price</h2>
+      <p class="sub">Count every order placed, including the ones that come back.</p>
+      <div class="sc-g">
+       <label class="sc-f"><span>Orders placed per day</span><span class="sc-in"><input type="number" inputmode="decimal" min="0" step="any" data-k="orders" name="orders_per_day"></span></label>
+       <label class="sc-f"><span>Days in the month</span><span class="sc-in"><input type="number" inputmode="numeric" min="1" max="31" step="1" data-k="days" name="days"></span></label>
+       <label class="sc-f"><span>Average order value</span><span class="sc-in"><b data-cur></b><input type="number" inputmode="decimal" min="0" step="any" data-k="aov" name="average_order_value"></span><small>What the customer pays for the products.</small></label>
+       <label class="sc-f"><span>Shipping you charge the customer</span><span class="sc-in"><b data-cur></b><input type="number" inputmode="decimal" min="0" step="any" data-k="shipCharged" name="shipping_charged"></span><small>Leave 0 for free shipping.</small></label>
+      </div>
+     </div>
+
+     <div class="sc-card">
+      <h2><i>3</i>Product and delivery</h2>
+      <p class="sub">Per order. Delivery and packaging are paid on every parcel you send, delivered or not.</p>
+      <div class="sc-g">
+       <label class="sc-f"><span>Product cost per order</span><span class="sc-in"><b data-cur></b><input type="number" inputmode="decimal" min="0" step="any" data-k="cost" name="product_cost"></span><small>Landed cost of what is in the parcel.</small></label>
+       <label class="sc-f"><span>Delivery cost per order</span><span class="sc-in"><b data-cur></b><input type="number" inputmode="decimal" min="0" step="any" data-k="ship" name="delivery_cost"></span><small>What the courier charges you.</small></label>
+       <label class="sc-f"><span>Packaging per order</span><span class="sc-in"><b data-cur></b><input type="number" inputmode="decimal" min="0" step="any" data-k="pack" name="packaging_cost"></span></label>
+      </div>
+     </div>
+
+     <div class="sc-card">
+      <h2><i>4</i>Returns and refused orders</h2>
+      <p class="sub">The number that decides most COD stores. Include refused parcels, failed deliveries and refunds.</p>
+      <div class="sc-g">
+       <label class="sc-f full"><span>Return rate</span><span class="sc-in"><input type="number" inputmode="decimal" min="0" max="100" step="any" data-k="ret" name="return_rate"><em>%</em></span><input type="range" min="0" max="80" step="1" data-k="ret" aria-label="Return rate slider"></label>
+       <label class="sc-f"><span>Return shipping per returned order</span><span class="sc-in"><b data-cur></b><input type="number" inputmode="decimal" min="0" step="any" data-k="retship" name="return_shipping"></span><small>Set 0 if your courier does not charge.</small></label>
+       <label class="sc-f"><span>Returned stock you cannot resell</span><span class="sc-in"><input type="number" inputmode="decimal" min="0" max="100" step="any" data-k="lost" name="returned_stock_lost"><em>%</em></span><small>Damaged, opened or refunded without return.</small></label>
+      </div>
+     </div>
+
+     <div class="sc-card">
+      <h2><i>5</i>How customers pay</h2>
+      <div class="sc-g">
+       <label class="sc-f full"><span>Share of orders on cash on delivery</span><span class="sc-in"><input type="number" inputmode="decimal" min="0" max="100" step="any" data-k="cod" name="cod_share"><em>%</em></span><input type="range" min="0" max="100" step="5" data-k="cod" aria-label="Cash on delivery share slider"><small>The rest are paid online by card or wallet.</small></label>
+       <label class="sc-f" data-if="cod"><span>COD fee, % of delivered value</span><span class="sc-in"><input type="number" inputmode="decimal" min="0" step="any" data-k="codFee" name="cod_fee_percent"><em>%</em></span></label>
+       <label class="sc-f" data-if="cod"><span>COD fee per delivered parcel</span><span class="sc-in"><b data-cur></b><input type="number" inputmode="decimal" min="0" step="any" data-k="codFix" name="cod_fee_flat"></span></label>
+       <div class="sc-f full" data-if="card" data-show="sp"><span>Online payments go through</span><div class="sc-seg" data-seg="pay" role="group" aria-label="Payment provider"><button type="button" data-v="sp">Shopify Payments</button><button type="button" data-v="gw">Another gateway</button></div></div>
+       <label class="sc-f" data-if="gw"><span>Gateway rate</span><span class="sc-in"><input type="number" inputmode="decimal" min="0" step="any" data-k="gwPct" name="gateway_percent"><em>%</em></span><small>Check your gateway's rate card.</small></label>
+       <label class="sc-f" data-if="gw"><span>Gateway fee per order</span><span class="sc-in"><b data-cur></b><input type="number" inputmode="decimal" min="0" step="any" data-k="gwFix" name="gateway_fixed"></span></label>
+       <label class="sc-ck full" data-if="codgw"><input type="checkbox" data-k="tpOnCod" name="shopify_fee_on_cod"><span>Shopify also charges its transaction fee on my COD orders. This is Shopify's stated policy for stores without Shopify Payments. Untick it if your bill shows otherwise.</span></label>
+      </div>
+     </div>
+
+     <div class="sc-card">
+      <h2><i>6</i>Shopify plan</h2>
+      <div class="sc-g">
+       <div class="sc-f full"><span>Plan</span><div class="sc-seg" data-seg="plan" role="group" aria-label="Shopify plan"><button type="button" data-v="basic">Basic</button><button type="button" data-v="grow">Grow</button><button type="button" data-v="advanced">Advanced</button></div></div>
+       <div class="sc-f full"><span>Billing</span><div class="sc-seg" data-seg="bill" role="group" aria-label="Billing period"><button type="button" data-v="y">Yearly</button><button type="button" data-v="m">Monthly</button></div></div>
+       <label class="sc-f" data-show="fx"><span>US dollar rate</span><span class="sc-in"><b data-cur></b><input type="number" inputmode="decimal" min="0" step="any" data-k="fx" name="usd_rate"></span><small>Your plan is billed in USD. Use today's rate.</small></label>
+       <label class="sc-f"><span>Apps and themes per month</span><span class="sc-in"><b data-cur></b><input type="number" inputmode="decimal" min="0" step="any" data-k="apps" name="apps_monthly"></span></label>
+      </div>
+      <p class="sc-hint" id="sc-planhint"></p>
+     </div>
+
+     <div class="sc-card">
+      <h2><i>7</i>Ads</h2>
+      <div class="sc-g">
+       <label class="sc-f"><span>Ad spend per day</span><span class="sc-in"><b data-cur></b><input type="number" inputmode="decimal" min="0" step="any" data-k="ads" name="ad_spend_per_day"></span><small>Meta, Google and TikTok together.</small></label>
+       <label class="sc-f"><span>Tax and bank charges on ad spend</span><span class="sc-in"><input type="number" inputmode="decimal" min="0" step="any" data-k="adTax" name="ad_tax_percent"><em>%</em></span><small>What your card or bank adds on top.</small></label>
+      </div>
+     </div>
+
+     <div class="sc-card">
+      <h2><i>8</i>Tax and fixed costs</h2>
+      <div class="sc-g">
+       <div class="sc-f full"><span><span data-tax>Tax</span> on your sales</span><div class="sc-seg" data-seg="taxMode" role="group" aria-label="Sales tax setting"><button type="button" data-v="none">Not registered</button><button type="button" data-v="incl">Included in my price</button><button type="button" data-v="added">Added on top at checkout</button></div><small>Only tax that is inside your price reduces what you keep.</small></div>
+       <label class="sc-f" data-if="vat"><span><span data-tax>Tax</span> rate</span><span class="sc-in"><input type="number" inputmode="decimal" min="0" step="any" data-k="vat" name="tax_rate"><em>%</em></span></label>
+       <div class="sc-f full" data-show="wht"><span>Your FBR status</span><div class="sc-seg" data-seg="filer" role="group" aria-label="Filer status"><button type="button" data-v="y">Active filer</button><button type="button" data-v="n">Non-filer</button></div><small>Income tax withheld on e-commerce sales: 2% on COD and 1% on digital payments for filers, 4% and 2% for non-filers.</small></div>
+       <label class="sc-f" data-show="wht"><span>Sales tax withheld by courier or gateway</span><span class="sc-in"><input type="number" inputmode="decimal" min="0" step="any" data-k="stw" name="sales_tax_withheld"><em>%</em></span></label>
+       <label class="sc-f"><span>Other fixed costs per month</span><span class="sc-in"><b data-cur></b><input type="number" inputmode="decimal" min="0" step="any" data-k="fixed" name="fixed_costs"></span><small>Salaries, rent, tools, content.</small></label>
+      </div>
+     </div>
+    </form>
+
+    <div id="sc-res" aria-live="polite">
+     <div class="sc-out">
+      <span class="k">Net profit per month</span>
+      <b id="sc-profit">0</b>
+      <p class="day" id="sc-profit-day"></p>
+      <p id="sc-verdict"></p>
+      <div class="sc-kpi">
+       <div class="g"><small>Profit margin</small><b id="sc-margin">0%</b></div>
+       <div><small>Profit per delivered order</small><b id="sc-per">0</b></div>
+       <div><small>Real ROAS</small><b id="sc-roas">0x</b></div>
+       <div><small>Break-even ROAS</small><b id="sc-beroas">0x</b></div>
+       <div><small>Ad cost per order</small><b id="sc-cpa">0</b></div>
+       <div class="g"><small>Most you can pay per order</small><b id="sc-becpa">0</b></div>
+      </div>
+      <div class="sc-flow">
+       <div><small>Placed</small><b id="sc-flow-placed">0</b></div>
+       <div><small>Delivered</small><b id="sc-flow-deliv">0</b></div>
+       <div><small>Returned</small><b id="sc-flow-ret">0</b></div>
+       <div><small>Sales</small><b id="sc-flow-rev">0</b></div>
+      </div>
+      <p id="sc-roastruth" hidden></p>
+      <div id="sc-bar" role="img" aria-label="Where your sales go"></div>
+      <div id="sc-leg"></div>
+      <details open>
+       <summary>Where the money goes, line by line</summary>
+       <ul id="sc-list"></ul>
+      </details>
+     </div>
+
+     <p id="sc-thr" hidden></p>
+
+     <div class="sc-next">
+      <span class="k">What to fix first</span>
+      <p id="sc-insight"></p>
+      <div class="sc-btns">
+       <a class="sc-b wa" id="sc-wa" href="https://wa.me/923009590042" target="_blank" rel="noopener">Send my numbers on WhatsApp</a>
+       <a class="sc-b gh" id="sc-cta" href="/website-design-agency/">See how we build stores <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+     </div>
+
+     <div class="sc-box">
+      <h3>Your break-even points</h3>
+      <p class="sub">Cross any of these and the month turns into a loss.</p>
+      <div class="sc-be">
+       <div><small>Highest return rate you survive</small><b id="sc-beret">0%</b></div>
+       <div><small>Lowest order value that works</small><b id="sc-beaov">0</b></div>
+       <div><small>What returns cost you a month</small><b id="sc-leak">0</b></div>
+      </div>
+     </div>
+
+     <div class="sc-two">
+      <div class="sc-box">
+       <h3>Return rate vs profit</h3>
+       <p class="sub">Same store, different return rates.</p>
+       <table class="sc-t"><tbody id="sc-sens"></tbody></table>
+      </div>
+      <div class="sc-box">
+       <h3>Which Shopify plan?</h3>
+       <p class="sub">Plan price plus Shopify's fees at your volume.</p>
+       <div id="sc-plans"></div>
+      </div>
+     </div>
+
+     <div class="sc-acts">
+      <button type="button" class="sc-b gh" data-act="copy">Copy results</button>
+      <button type="button" class="sc-b gh" data-act="link">Copy share link</button>
+      <button type="button" class="sc-b gh" data-act="reset">Reset to example</button>
+     </div>
+    </div>
+   </div>
+
+   <div id="sc-mbar" data-hide="0"><span><small>Net profit per month</small><b id="sc-mbar-v">0</b></span><a href="#sc-res">See breakdown</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="sc-copy">
+ <div class="wrap">
+  <h2>What this Shopify calculator counts that others skip</h2>
+  <p class="lead">A product calculator that only subtracts cost from price tells you a margin you will never see in the bank. These are the lines that eat a Shopify store's profit in real life.</p>
+  <div class="sc-cols">
+   <article><h3>Returns and refused parcels</h3><p>You pay for the ad, the delivery and the packaging on every order placed, but only delivered orders bring money in. The calculator charges all of them correctly and shows the highest return rate your store can survive.</p></article>
+   <article><h3>Shopify's fees in your country</h3><p>With Shopify Payments you pay a card rate. Without it, Shopify adds 2%, 1% or 0.6% of its own on top of your gateway. The right setup loads when you pick your country.</p></article>
+   <article><h3>Cash on delivery</h3><p>Set the share of COD orders, the courier's COD fee and whether Shopify charges its transaction fee on them. Built for Pakistan, India and the Gulf, where COD is normal.</p></article>
+   <article><h3>Tax that comes out of your price</h3><p>VAT and GST that sit inside your price are not your money. In Pakistan, couriers and gateways also withhold tax on every delivered order. Both are taken off before profit.</p></article>
+   <article><h3>Real ROAS, not Ads Manager ROAS</h3><p>Ads Manager counts orders that later come back. You see both numbers, plus the ROAS that Ads Manager must show for you to break even.</p></article>
+   <article><h3>The cheapest Shopify plan</h3><p>A bigger plan has lower fees. The calculator adds the plan price and Shopify's cut at your volume, and tells you which plan costs you least.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="sc-copy">
+ <div class="wrap">
+  <h2>How Shopify profit, margin and ROAS are calculated</h2>
+  <p class="lead">Nothing hidden. These are the formulas the calculator uses, so you can check any number yourself.</p>
+  <div class="sc-form">
+   <div><b>Delivered orders</b><span>Orders placed &times; (1 &minus; return rate)</span></div>
+   <div><b>Sales</b><span>Delivered orders &times; (order value + shipping charged)</span></div>
+   <div><b>Net sales</b><span>Sales &minus; VAT or GST that is included in your price</span></div>
+   <div><b>Net profit</b><span>Net sales &minus; product cost &minus; delivery on every order &minus; return shipping &minus; packaging &minus; card and COD fees &minus; Shopify fees &minus; withheld tax &minus; Shopify plan &minus; ad spend &minus; fixed costs</span></div>
+   <div><b>Profit margin</b><span>Net profit &divide; net sales</span></div>
+   <div><b>Real ROAS</b><span>Sales from delivered orders &divide; ad spend</span></div>
+   <div><b>Break-even ROAS</b><span>Sales &divide; (net profit + ad spend). Below this number your ads lose money.</span></div>
+   <div><b>Break-even cost per order</b><span>(Net profit + ad spend) &divide; orders placed. The most you can pay for one order.</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="sc-copy">
+ <div class="wrap">
+  <h2>Shopify fees and tax by country</h2>
+  <p class="lead">The starting numbers loaded for each market. Shopify changes prices, and tax rules change with every budget, so treat these as a starting point and edit anything in the calculator.</p>
+  <div class="sc-tw">
+   <table class="sc-rates">
+    <thead><tr><th>Country</th><th>Basic / Grow / Advanced (billed yearly, per month)</th><th>Online card rate</th><th>If you use another gateway</th><th>Tax on sales</th></tr></thead>
+    <tbody>
+     <tr><td>Pakistan</td><td>US$19 / $49 / $299</td><td>Shopify Payments not available</td><td>Shopify adds 2% / 1% / 0.6%</td><td>Sales tax 18%. Couriers and gateways withhold sales tax and income tax on e-commerce orders.</td></tr>
+     <tr><td>United States</td><td>$29 / $79 / $299</td><td>2.9% / 2.7% / 2.5% + 30&cent;</td><td>Shopify adds 2% / 1% / 0.6%</td><td>State sales tax, added at checkout</td></tr>
+     <tr><td>United Kingdom</td><td>&pound;19 / &pound;49 / &pound;259</td><td>2% / 1.7% / 1.5% + 25p</td><td>Shopify adds 2% / 1% / 0.6%</td><td>VAT 20%, included in prices. Registration threshold &pound;90,000.</td></tr>
+     <tr><td>Canada</td><td>C$37 / C$99 / C$389</td><td>2.8% / 2.6% / 2.4% + 30&cent;</td><td>Shopify adds 2% / 1% / 0.6%</td><td>GST 5% plus provincial tax, added at checkout. Threshold C$30,000.</td></tr>
+     <tr><td>Australia</td><td>A$42 / A$114 / A$431</td><td>1.7% / 1.55% / 1.35% + 30&cent;</td><td>Shopify adds 2% / 1% / 0.6%</td><td>GST 10%, included in prices. Threshold A$75,000.</td></tr>
+     <tr><td>UAE</td><td>US$24 / $69 / $299</td><td>2.9% / 2.8% / 2.7% + AED 1</td><td>Shopify adds 2% / 1% / 0.6%</td><td>VAT 5%. Mandatory registration above AED 375,000.</td></tr>
+     <tr><td>India</td><td>&#8377;1,499 / &#8377;5,599 / &#8377;22,680</td><td>Shopify Payments not available</td><td>Shopify adds 2% / 1% / 0.6%</td><td>GST, included in prices. Rate depends on the product.</td></tr>
+     <tr><td>Eurozone</td><td>&euro;24 / &euro;69 / &euro;289</td><td>From 2% / 1.7% / 1.5% + &euro;0.25</td><td>Shopify adds 2% / 1% / 0.6%</td><td>VAT included in prices: Germany 19%, France 20%, Netherlands 21%, Ireland 23%, Italy 22%, Spain 21%.</td></tr>
+    </tbody>
+   </table>
+  </div>
+  <p class="sc-src">Plan prices and card rates were checked against Shopify's pricing pages for each country on 16 December 2026. Card rates shown are for standard domestic cards; Amex, premium and international cards cost more. Tax notes are a general guide, not tax advice. Confirm your own position with an accountant.</p>
+
+  <div class="sc-help">
+   <div>
+    <h2>The numbers told you what is wrong. We fix it.</h2>
+    <p class="lead">Digital Lineup is a marketing and content studio. For online stores we do the parts that move these numbers: a store that converts, product photos that match what arrives, and ads judged by cost per order.</p>
+   </div>
+   <ul>
+    <li><a href="/website-design-agency/"><span>Store and website design<small>Fast pages that turn visits into orders</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+    <li><a href="/product-photography/"><span>Product photography<small>Honest photos mean fewer returns</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+    <li><a href="/meta-ads-agency/"><span>Meta ads<small>Run against your break-even cost per order</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+    <li><a href="/social-media-marketing-agency/"><span>Social media management<small>Content that builds trust before the ad</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<script src="/free-tools/assets/shopify-calc.js?v=20261216a" defer></script>
