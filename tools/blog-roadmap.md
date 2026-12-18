@@ -31,6 +31,7 @@ Status: [ ] todo, [x] published (add the date and slug)
 /multan/, /marketing-for-restaurants/, /marketing-for-solar-companies/, /marketing-for-schools/, /marketing-for-manufacturers/, /outsource-social-media-management/, /ali-hannan-siddique/. Link new posts to the matching one. Service pages moved: /services/<x>/ is now /social-media-marketing-agency/, /meta-ads-agency/, /video-production-company/, /branding-agency/, /food-photography/, /product-photography/, /influencer-marketing-agency/, /website-design-agency/, hub /digital-marketing-services/.
 
 ## Published
+- 2026-12-18 no new post (shopify-fees-in-pakistan already scheduled for today). Friday refresh: corporate-video-production-in-multan tightened, new quick answer on films without a shoot day (Rainbow 2 motion films, 3D particles film), new "three films a manufacturer actually needs" section (Boota plant film, Rainbow explainer, Shan 3 films), video stats panel (100M+ views, 1,000+ assets, Apex 11M and 1M+ films, 5.0 from 16 Google reviews), links to /marketing-for-manufacturers/, /product-photography/, product photography and Webflow vs WordPress posts, /work/apex-solar.html, /work/shan-electronics.html, /work/rainbow-printing.html.
 - [x] 2026-12-18 shopify-fees-in-pakistan (Shopify calculator country series, scheduled 16 Dec; goes live at its `publish:` UTC time)
 - [x] 2026-12-20 shopify-fees-in-the-united-states
 - [x] 2026-12-22 shopify-fees-in-the-uk
