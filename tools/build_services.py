@@ -202,7 +202,7 @@ def build_one(src):
         ]
     if faqs:
         ld.append({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
-            {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': re.sub('<[^>]+>', '', a)}} for q, a in faqs]})
+            {'@type': 'Question', 'name': html.unescape(q), 'acceptedAnswer': {'@type': 'Answer', 'text': html.unescape(re.sub('<[^>]+>', '', a))}} for q, a in faqs]})
     ldtag = ''.join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False) + '</script>' for x in ld)
     robots = '<meta name="robots" content="noindex,follow">' if meta.get('noindex') else ''
     og = SITE + meta.get('og_image', '/og-home.jpg')
